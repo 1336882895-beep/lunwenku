@@ -1,0 +1,14 @@
+{"semantic_unit_id": "su001", "summary": "开拓型殖民地框架：加拿大、澳大利亚、新西兰的殖民经济与自治。", "source_block_refs": ["b001", "b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "加拿大工业：造船、铁路车辆、农具、梅西-哈里斯、万纳缝纫机。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "加拿大印刷与插图：哈利法克斯公报、铸字厂、木刻、网版、画报。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "加拿大太平洋铁路公司宣传：范·霍恩、海报、摄影、旅游。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "澳大利亚殖民经济、联邦成立与制造业。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "澳大利亚产品设计：回飞镖、小麦剥离机、保冷食柜、冷冻、剪毛机、收割机。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "澳大利亚家具与家居用品：工艺美术运动、陶瓷、玻璃。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "澳大利亚马车、铁路与殖民地展览。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "澳大利亚实用美术教育：吕西安·亨利、林顿、克拉克。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su010", "summary": "澳大利亚报纸与期刊：墨尔本潘趣、公报、画报。", "source_block_refs": ["b011"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su011", "summary": "澳大利亚商业艺术：绰德尔、海报工作室、商标、原住民形象。", "source_block_refs": ["b012"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su012", "summary": "新西兰：毛利工艺、怀唐伊条约、冻肉、乳品、陶瓷、展览、设计教育。", "source_block_refs": ["b013"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su013", "summary": "新西兰印刷与出版：报纸、毛利语报刊、哈丁、年鉴、商标。", "source_block_refs": ["b014"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su014", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b015"], "loss_note": "无", "uncertainty": "低"}

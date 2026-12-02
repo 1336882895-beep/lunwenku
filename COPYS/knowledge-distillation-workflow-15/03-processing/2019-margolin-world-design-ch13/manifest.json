@@ -1,0 +1,44 @@
+{
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2019-margolin-world-design-ch13/source.md",
+      "sha256": "sha256:ebb4f903432da57ac6109bceeaa47b9751f21a4a96476bed6fdadbbce5fde9e6",
+      "role": "primary_text"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2019-margolin-world-design-ch13/source.md"
+    ]
+  },
+  "input_fingerprint": "sha256:5891a66144fce6984555695952ec76a7ebfc0efc1a62e165f19e94b7f3540a2a",
+  "coverage": {
+    "source_blocks_total": 14,
+    "source_blocks_reviewed": 14,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1061,
+    "scope_lines_reviewed": 1061
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-12-02T00:00:00Z",
+    "source_version": "sha256:5891a66144fce6984555695952ec76a7ebfc0efc1a62e165f19e94b7f3540a2a",
+    "omission_count": 0,
+    "acceptance_boundary": "第13章正文 L1–L1061，含标题、图注与书目；书目按 apparatus 排除。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:9feea2cbd844d2df735e6cacdf7f07f0f91c17774a92c5d88fdc517a31ee5896",
+    "semantic-units.jsonl": "sha256:0cfde19c764ccc4a894a2982a50b9d4efd4a6b910e3c8c2aa03a513a59e2ec47",
+    "candidate-ledger.jsonl": "sha256:459cc69ca6d967fae1dbc1c78b08841329e0b7c4a104a1352fc1bb25543d3991",
+    "summary.md": "sha256:74f401a553ac16352daa47dd70bcf049d121cb984946d8e0b992d163847c062b"
+  }
+}

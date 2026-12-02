@@ -1,0 +1,13 @@
+{"semantic_unit_id": "su001", "summary": "19世纪世界中心/边缘、消费群落与拉美/日本/中国/奥斯曼的初步工业化。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "拉丁美洲印刷文化、世俗文学与商业图像需求。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "墨西哥印刷与波萨达：甘布里多、阿罗约印刷所、calavera、corrido。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "巴西印刷与画报：皇家印刷所、德·保拉·布里托、弗洛伊斯、阿格斯蒂尼。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "阿根廷与古巴：新艺术海报、Caras y Caretas、雪茄商标。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "日本工业化：佩里、明治维新、福泽谕吉、铁路、人力车、帝国工程学院。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "日本版画与商业图像：浮世绘、横滨绘、看板、引札、番付。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "中国工业化：鸦片战争、洋务运动、江南制造局、南京南洋劝业会。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "中国印刷与广告：申报、点石斋、吴友如、月份牌。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su010", "summary": "香港：殖民工业、工业艺术展、关伟农与月份牌。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su011", "summary": "奥斯曼与阿拉伯世界：现代化、纳尔吉尔、织毯、1863博览会、布拉奇印刷所、书法。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su012", "summary": "波斯：纳歇尔-丁、Dar-al Fonoun、平版印刷。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su013", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b011"], "loss_note": "无", "uncertainty": "低"}

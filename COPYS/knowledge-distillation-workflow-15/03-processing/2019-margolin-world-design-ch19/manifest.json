@@ -1,0 +1,44 @@
+{
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2019-margolin-world-design-ch19/source.md",
+      "sha256": "sha256:3064decca23f2723dea986ef4b8d11e1c7fe1608abec6f92e91e529ed7897a4b",
+      "role": "primary_text"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2019-margolin-world-design-ch19/source.md"
+    ]
+  },
+  "input_fingerprint": "sha256:f07525a6e27907fdacc5ef2891a71e366fbd11ad16120575c25bdd627a64596d",
+  "coverage": {
+    "source_blocks_total": 7,
+    "source_blocks_reviewed": 7,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 125,
+    "scope_lines_reviewed": 125
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-12-02T00:00:00Z",
+    "source_version": "sha256:f07525a6e27907fdacc5ef2891a71e366fbd11ad16120575c25bdd627a64596d",
+    "omission_count": 0,
+    "acceptance_boundary": "第19章正文 L1–L125，含标题、图注与参考文献区块；书目按 apparatus 排除。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:bbfd8aee40a5309d8e744f54ccc6c3f8bc4c0cbbf0914a1f00f64109d421626a",
+    "semantic-units.jsonl": "sha256:851b421866fdef3fc05ce06d5543d2d713b0ba0226ad4dd41d2e7e2ac1b5ec00",
+    "candidate-ledger.jsonl": "sha256:99310dbd9b203a6cd2d15683b34b7a7641372e69f31db655e04ae4f56eea6999",
+    "summary.md": "sha256:86accd5d1035a2164863034d9155d0c49175962b8713568e9ec34a2caf934ff2"
+  }
+}

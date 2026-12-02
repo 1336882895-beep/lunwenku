@@ -1,0 +1,109 @@
+﻿类型,type,名称,英文名,子类,角色,准入,来源行,依据,备注
+人物,person,克里斯托弗·斯特林格,Christopher Stringer,scholar,actor,admit,L29,提出“走出非洲”（Out of Africa）理论，推定现代人类约10万年前起源于非洲并向外迁移。,
+人物,person,米尔福德·沃尔波夫,Milford Wolpoff,scholar,actor,admit,L29,提出与“走出非洲”对抗的理论，宣称人类在世界各地由早期物种独立进化而来。,
+人物,person,路易斯·利基,Louis Leakey,scholar,actor,admit,L37,考古学家，20世纪30年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化工具。,
+人物,person,马雷克·科恩,Marek Kohn,scholar,actor,admit,L45,与米森共同提出手斧可能具有象征目的、甚至作为男性展示品的理论。,
+人物,person,史蒂芬·米森,Steven Mithen,scholar,actor,admit,L45,与科恩共同提出手斧可能具有象征目的、甚至作为男性展示品的理论。,
+人物,person,刘易斯·芒福德,Lewis Mumford,scholar,context,admit,L15,在《人类进化过程》中把早期文明相关活动视作文明表现，并把文化定义为与组织化生活方式的分离。,
+人物,person,克里斯蒂安斯泰恩森·托姆森,Jurgensen Thomsen,scholar,actor,admit,L65,丹麦考古学家，19世纪初系统总结石器、青铜、铁三时代体系，用于分类史前古器物。,原文作 Jurgensen Thomsen（1788—1865）；通译 Christian Jürgensen Thomsen。
+人物,person,丹尼尔·威尔逊,Daniel Wilson,scholar,actor,admit,L65,苏格兰考古学家，以三时代系统为依据，1851年发表专著，向英语大众介绍“史前”一词。,
+机构,institution,丹麦国家博物馆,National Museum of Denmark,museum,context,admit,L65,丹尼尔·威尔逊在此模仿托姆森的古器排列方式，并据此发表1851年专著。,
+文化,culture,奥杜韦文化,Oldowan,tradition,context,admit,"L37, L39",与能人及东非直立人相关的石器工具制造，得名于坦桑尼亚奥杜韦峡谷；又称 Mode 1。,
+文化,culture,阿舍利文化,Acheulean,tradition,context,admit,"L41, L43",约170万年前开始传播到非洲、亚洲和欧洲；以心形、锥形、卵形手斧为代表，又称 Mode 2。,
+文化,culture,莫斯特文化,Mousterian,tradition,context,admit,L59,由阿舍利石器演变而来，以勒瓦卢瓦技术制作，与穴居人相关；又称 Mode 3。,
+文化,culture,奥瑞纳文化,Aurignacian,tradition,context,admit,L61,约4.7万—4.1万年前欧洲和西南亚的文化；以长火石刀、骨角工具、项链与象牙珠为代表；又称 Mode 4。,
+文化,culture,绳文文化,Jomon,tradition,context,admit,"L80, L83",约公元前12000—前300年的日本文化；以绳纹陶器著称，陶器用于贮存和烹饪。,
+地点,place,非洲,Africa,geographical_region,context,admit,L29,现代人类约10万年前起源于非洲，随后迁移至大陆内外。,
+地点,place,坦桑尼亚,Tanzania,geographical_region,context,admit,L37,奥杜韦峡谷所在地，奥杜韦文化得名于此。,
+地点,place,奥杜韦峡谷,Olduvai Gorge,archaeological_site,context,admit,L37,路易斯·利基20世纪30年代在此发现第一批奥杜韦工具。,
+地点,place,南非,South Africa,geographical_region,context,admit,L39,奥杜韦文化在东非繁盛后传播到南非。,
+地点,place,圣阿舍利,Saint-Acheul,archaeological_site,context,admit,L41,法国亚眠的郊区，阿舍利工具命名地；19世纪在此发现工具样品。,
+地点,place,玛卡龚杜雷,Melka Kunture,archaeological_site,context,admit,L49,埃塞俄比亚遗址，图1.01奥杜韦砍斫器出土地。,原文作 Melka Kunrure，通译 Melka Kunture。
+地点,place,埃塞俄比亚,Ethiopia,geographical_region,context,admit,L49,玛卡龚杜雷遗址所在国。,
+地点,place,奥瑞纳克,Aurignac,archaeological_site,context,admit,L61,法国南部村庄，奥瑞纳文化命名地。,
+地点,place,丹麦,Denmark,geographical_region,context,admit,L63,现存最古老完好的弓——候姆皋弓的出土地。,
+地点,place,英国湖区,Lake District,geographical_region,context,admit,L75,绿岩产地，为兰代尔斧子制造提供原材料。,
+地点,place,兰代尔派克,Langdale Pike,archaeological_site,context,admit,L70,新石器时代斧头工场，图1.04绿岩斧出土地。,
+地点,place,中国湖南,"Hunan, China",geographical_region,context,admit,L83,"考古学家在此发掘出18,000年前的陶器碎片。",
+地点,place,日本,Japan,geographical_region,context,admit,L83,绳文文化所在地，早期陶器样本约公元前12000—前300年。,
+地点,place,印度中央邦,"Madhya Pradesh, India",geographical_region,context,admit,L87,礼堂洞穴（Auditorium Cave）石刻所在地，至少有29万年历史。,
+地点,place,欧莱里,Olary,archaeological_site,context,admit,L87,澳大利亚南部地区，发现圆形、轨道形和杯形石刻。,
+地点,place,阿纳姆地,Arnhem Land,geographical_region,context,admit,L87,澳大利亚北部，原住民岩画极丰富，包含数百处遗迹、上千幅图画。,
+地点,place,瓦隆蓬达尔克,Vallon-Pont-d'Arc,archaeological_site,context,admit,L89,法国西南部，佩什摩尔、拉斯科、哥姆洞穴等岩画集中区。,
+地点,place,拉斯科,Lascaux,archaeological_site,context,admit,L89,法国西南部著名洞穴壁画遗址，旧石器时代晚期。,
+地点,place,阿尔塔米拉,Altamira,archaeological_site,context,admit,L89,西班牙北部著名洞穴壁画遗址，旧石器时代晚期。,
+地点,place,阿杰尔高原,Tassili n'Ajjer,geographical_region,context,admit,L99,撒哈拉沙漠地区，保存旧石器时代洞穴壁画之后的重要岩画，约前2500—前1500年。,
+地点,place,美索不达米亚,Mesopotamia,geographical_region,context,admit,L25,书写系统第一批例证独立出现地之一，约公元前3200年。,
+地点,place,中美洲,Mesoamerica,geographical_region,context,admit,L25,书写系统独立出现地之一，约公元前600年。,
+作品,work,玛卡龚杜雷奥杜韦砍斫器,Oldowan chopper from Melka Kunture,,subject,admit,L49,图1.01，埃塞俄比亚玛卡龚杜雷出土的奥杜韦文化砍斫器。,
+作品,work,阿舍利手斧,Acheulean handaxe,,subject,admit,L53,"图1.02，公元前500,000—前300,000年间的阿舍利手斧。",图为典型标本，非唯一对象。
+作品,work,奥瑞纳Mode 4工具,Aurignacian Mode 4 tool,,subject,admit,L56,"图1.03，公元前37,000—前28,000年间的奥瑞纳Mode 4工具。",
+作品,work,兰代尔绿岩斧,Langdale greenstone axe,,subject,admit,L70,图1.04，兰代尔派克斧头工场产品，新石器时代，公元前3500—前2100年。,
+作品,work,绳文陶制炊具,Jomon pottery cooking vessel,,subject,admit,L80,图1.05，早期绳文文化陶制炊具，约公元前5000年。,
+作品,work,候姆皋弓,Holmgaard bow,,subject,admit,L63,"现存最古老完好的弓，来自丹麦，可追溯至约公元前9,000年。",
+作品,work,独木舟,Dugout canoe,,subject,admit,L63,由空心树干制成，学者认为第一艘船出现于这一时期。,具体实例未具名。
+作品,work,礼堂洞穴石刻,Auditorium Cave petroglyphs,,subject,admit,L87,"印度中央邦礼堂洞穴石刻，至少有290,000年历史，可能达700,000年。",
+作品,work,欧莱里石刻,Olary petroglyphs,,subject,admit,L87,澳大利亚南部欧莱里地区，包含圆形、轨道形和杯形几何形状。,
+作品,work,阿纳姆地岩画,Arnhem Land rock art,,subject,admit,L87,澳大利亚北部，原住民艺术家创造的数百处遗迹、上千幅图画。,
+作品,work,拉斯科洞窟壁画,Lascaux cave paintings,,subject,admit,L89,法国西南部旧石器时代晚期洞穴壁画，约公元前40000—前10000年。,
+作品,work,阿尔塔米拉洞窟壁画,Altamira cave paintings,,subject,admit,L89,西班牙北部旧石器时代晚期洞穴壁画。,
+作品,work,阿杰尔高原岩画,Tassili n'Ajjer rock art,,subject,admit,L99,撒哈拉沙漠地区，描绘人类与动物、畜牧场景，约前2500—前1500年。,
+出版物,publication,《人类进化过程》,The Transformations of Man,monograph,source_document,admit,L15,刘易斯·芒福德的著作；本章引用其关于文明表现与文化定义的论述。,作为本章的理论来源使用，不是书目附录中的 apparatus。
+术语,term,设计,Design,,context,admit,L9,本章讨论用“设计”归纳工具制造活动是否正当；工具制造与后世设计共享目的性。,
+术语,term,史前,Prehistoric,,context,admit,L13,曾与原始概念相关；近几十年学者发现早期人类及其祖先的创造力与适应能力更强。,
+术语,term,史前史,Prehistory,,context,admit,L13,本章以新石器时期定居生活为起点展开的史前史叙述。,
+术语,term,历史,History,,context,admit,L13,狭义历史从人类留下可解释其生活方式的语言痕迹开始；广义可延伸至宇宙或银河系产生。,
+术语,term,文明,Civilization,,context,admit,L15,曾用来描述城市居民的定居群体，他们在农业、贸易、交通、技术、科学、法律、艺术和文字书写方面成就显著。,
+术语,term,文化,Culture,,context,admit,L15,芒福德将其定义为与组织化生活方式的分离；组织方式指狩猎者和采集者组成的小社会。,
+术语,term,能人,Homo habilis,,context,admit,L7,生存于260万—170万年前旧石器时代早期的人类祖先，被称为第一个工具制造者。,物种名，不建人物卡。
+术语,term,智人,Homo sapiens,,context,admit,"L17, L59",人类祖先逐渐进化成的物种；学会创造和制作工具，约20万年前起源。,物种名，不建人物卡。
+术语,term,穴居人,Neanderthal,,context,admit,L59,现代人或智人的亚种群，最初出现于60万—35万年前，约3万年前消失。,物种名，不建人物卡。
+术语,term,石器时代,Stone Age,,context,admit,L65,托姆森三时代体系之一，与青铜时代、铁器时代并列。,
+术语,term,青铜时代,Bronze Age,,context,admit,L65,三时代体系之一。,
+术语,term,铁器时代,Iron Age,,context,admit,L65,三时代体系之一。,
+术语,term,旧石器时代,Paleolithic,,context,admit,L67,石器时代第一部分，从200万年前延伸到公元前10000年；又分早、中、晚期。,
+术语,term,中石器时代,Mesolithic,,context,admit,L67,公元前10000—前7000年。,
+术语,term,新石器时代,Neolithic,,context,admit,L67,公元前7000—前2300年；从游牧狩猎采集转向农耕、驯养与定居。,
+术语,term,三时代系统,Three Age system,,context,admit,L65,托姆森以石头、青铜、铁三种原材料划分史前史的分类体系。,
+术语,term,Mode 1,Mode 1,,context,admit,L39,奥杜韦工具的另一个名称，与阿舍利Mode 2及后续文化相区分。,
+术语,term,Mode 2,Mode 2,,context,admit,L41,阿舍利石器的技术分类。,
+术语,term,Mode 3,Mode 3,,context,admit,L59,莫斯特类型，由阿舍利石器演变而来，以勒瓦卢瓦技术制作。,
+术语,term,Mode 4,Mode 4,,context,admit,L61,与奥瑞纳文化相关的工具技术，以长火石刀和骨角工具为代表。,
+术语,term,Mode 5,Mode 5,,context,admit,L63,细石器技术，由小块石头制成，用于矛和箭头尖端。,
+术语,term,薄鳞片石,Flake,,context,admit,L39,用石锤击打岩心去除的碎片，锋利边缘可切割。,
+术语,term,岩心,Core,,context,admit,L39,工具制造原料，多为溪流或河流中的光滑岩心/鹅卵石。,
+术语,term,手斧,Handaxe,,context,admit,L41,阿舍利工具的代表，按心形、锥形、卵形等形状分类。,
+术语,term,两面器,Biface,,context,admit,L43,阿舍利工具在石头两端经过对称处理的名称。,
+术语,term,复合式工具,Composite tool,,context,admit,L63,由两种不同材料结合而成的工具，如弓、箭、犁。,
+术语,term,细石器,Microlith,,context,admit,L63,由小块石头制成，用于矛、箭头等复合工具。,
+术语,term,视觉再现,Visual representation,,context,admit,L17,以一种自我意识的形式出现，使后代能依靠前人记录经验。,
+术语,term,书写系统,Writing system,,context,admit,"L21, L23",将意义分解为独立元素并灵活组织，涵盖比单张图片更广的表达形式。,
+术语,term,音标符号,Phonetic symbols,,context,admit,L21,最早的音标符号被视为后来符号系统的先驱和公共交流工具的初始尝试。,
+术语,term,定居,Sedentism,,context,admit,L73,新石器时代从游牧狩猎采集转向建造固定居所的定居社群。,
+术语,term,农业,Agriculture,,context,admit,L73,新石器时代转型为耕作粮食、驯养动物的重要发展。,
+术语,term,驯养,Domestication,,context,admit,L73,新石器时代对动物的驯养，与农耕共同构成定居生活基础。,
+观念,idea,工具制造是设计的发端,Tool-making as the origin of design,theory,context,admit,"L9, L17",工具制造与后世设计共享目的性；将工具制造视作最初的设计活动形式。,本章核心主张。
+观念,idea,芒福德的文明/文化区分,Mumford's civilization/culture distinction,theory,context,admit,L15,把早期文明相关活动视作文明表现，把文化定义为与组织化生活方式的分离。,由文明、文化、组织化生活方式等术语构成。
+观念,idea,手斧的象征与性选择理论,Handaxe as symbolic/sexual display,theory,context,admit,L45,科恩与米森认为许多手斧可能具有象征目的，甚至作为男性寻找伴侣的展示品。,推测性主张。
+观念,idea,洞穴绘画是狩猎观察的记录,Cave painting as record of hunting observation,theory,context,admit,L91,近年研究更倾向于把洞穴绘画解释为对狩猎者实际观察的描述，而非魔力或宗教意义。,解释性主张。
+观念,idea,文化现象并非线性演变,Non-linear cultural evolution,theory,context,admit,L31,人类实践根据当地地理条件创造；应警惕认为任何文化现象都线性演变的叙事。,
+事件,event,走出非洲迁徙,Out of Africa migration,historical_occurrence,context,admit,L29,现代人类约10万年前起源于非洲，在10万—5万年前迁移至大陆内外。,
+事件,event,第一批奥杜韦工具的发现,Discovery of the first Oldowan tools,discovery,context,admit,L37,路易斯·利基20世纪30年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦工具。,
+事件,event,第一批文字系统的独立出现,Independent emergence of writing systems,historical_occurrence,context,admit,L25,约公元前3200年出现在美索不达米亚，约公元前1800年出现在中国，约公元前600年出现在中美洲。,
+事件,event,新石器时代定居转型,Neolithic sedentary transition,historical_occurrence,context,admit,L73,从狩猎采集者游牧群体转向耕作、驯养动物和建造固定居所的定居社群。,
+事件,event,丹尼尔·威尔逊发表专著,Daniel Wilson's 1851 monograph,historical_occurrence,context,admit,L65,1851年发表专著，向英语大众介绍“史前”一词。,专著书名未载，暂不建 publication。
+工序,procedure,奥杜韦工具制造,Oldowan knapping,manufacturing,context,admit,L39,用球面石锤击打岩心去除薄鳞片石；鳞片石锋利边缘用于切割，岩心用于砍砸。,
+工序,procedure,阿舍利手斧打制,Acheulean biface knapping,manufacturing,context,admit,L43,用锤石、骨头、鹿角和木材制作；石头两端对称处理，形成心形、锥形、卵形手斧。,
+工序,procedure,勒瓦卢瓦技术,Levallois technique,manufacturing,context,admit,L59,将鳞片石石芯像龟甲一样通体磨光的系统方法；与莫斯特文化和穴居人相关。,
+工序,procedure,细石器制作,Microlith production,manufacturing,context,admit,L63,用小石块制成细石器，用树脂、动物筋或皮条固定在木条、骨头等杆状物上。,
+工序,procedure,弓箭制作,Bow-and-arrow making,manufacturing,context,admit,L63,将箭与附有弹力弯曲木条作弦的弓结合；箭有凹槽，拉弦放箭。,
+工序,procedure,陶器制作,Pottery making,manufacturing,context,admit,L83,用黏土制作陶罐，绳纹按压形成装饰；陶罐用于做饭和贮存。,
+工序,procedure,绿岩斧打磨,Polished greenstone axe manufacture,manufacturing,context,admit,L75,对玄武岩、绿岩等不适合做片刀的石头进行打磨和抛光，制成斧头与扁斧。,
+工序,procedure,洞穴绘画,Cave painting,process,context,admit,"L87, L91",在洞穴和岩石上描绘日常生活尤其是狩猎的叙事性图像；也有石刻和蜜蜡浮雕。,
+人物,person,能人,Homo habilis,,,pending/mention_only,L7,物种名，不是单个自然人；按术语处理。,未建卡
+人物,person,智人,Homo sapiens,,,pending/mention_only,L17,物种名；按术语处理。,未建卡
+人物,person,穴居人,Neanderthal,,,pending/mention_only,L59,亚种群名；按术语处理。,未建卡
+建筑,building,固定居所,Permanent dwellings,,,pending/mention_only,L73,新石器时代定居的房屋，但未给出具体建筑名；待决。,未建卡
+文明,civilization,美索不达米亚文明,Mesopotamian civilization,,,pending/mention_only,L25,仅作为文字起源地出现，未展开文明综合体陈述；待决。,未建卡
+档案,archive,史前岩画档案,Prehistoric rock art archive,,,pending/mention_only,L87,岩画是作品/图像，不是文献档案；不建 archive。,未建卡
+出版物,publication,威尔逊1851年专著,Wilson's 1851 monograph,,,pending/mention_only,L65,专著书名未载，暂不建 publication。,未建卡

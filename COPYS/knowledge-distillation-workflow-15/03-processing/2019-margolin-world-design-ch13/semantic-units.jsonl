@@ -1,0 +1,15 @@
+{"semantic_unit_id": "su001", "summary": "美国工业化、南北战争、铁路、从家庭到工厂与设计教育缺失。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "震颤派：安·李、简朴家具、环形锯、社区与专利。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "纽约水晶宫与1876费城百年博览会：惠特沃斯、瓦利斯、科利斯蒸汽机、妇女馆。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "美国设计教育：费城女子学院、库伯联盟、沃尔特·史密斯、塔斯基吉、杜波依斯。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "美国家具：贝尔特、托马斯·戴、赫特兄弟、大急流城、肯德尔。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "美国装饰艺术：王尔德、鲁克伍德、坎迪斯·惠勒、蒂芙尼。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "美国工艺美术运动：斯蒂克利、哈伯德、赖特、莫里斯椅、机器美学。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "科技发明与机械艺术：垂直一体化、产品服务、生产工程。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "电、声、光、农业、造船与住宅：贝尔、爱迪生、伊士曼、比切、缝纫机、打字机。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su010", "summary": "1893年世界哥伦比亚博览会：电气时代、妇女馆、殖民地展示。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su011", "summary": "大众传播：彩色文明、整行铸排、网版、木刻、平版、柯里尔和艾伍兹、普朗。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su012", "summary": "《世纪词典》OCR 页；仅族群报刊段落可用。", "source_block_refs": ["b011"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su013", "summary": "书籍出版与印刷：哈珀、工艺美术印刷所、罗杰斯、阿普迪克。", "source_block_refs": ["b012"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su014", "summary": "广告、海报、职业平面设计与包装：艾耶、潘菲尔德、布拉德利、高迪、商标。", "source_block_refs": ["b013"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su015", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b014"], "loss_note": "无", "uncertainty": "低"}

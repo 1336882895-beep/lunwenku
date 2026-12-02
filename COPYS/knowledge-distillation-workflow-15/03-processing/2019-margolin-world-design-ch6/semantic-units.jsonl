@@ -1,0 +1,11 @@
+{"semantic_unit_id": "su001", "summary": "文艺复兴与中世纪连续性、人文主义、机械艺术、劳动分工与资本主义。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "意大利：工坊、disegno、Verrocchio、Leonardo、cassone、Murano 玻璃、威尼斯军械厂。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "葡萄牙/西班牙/荷兰：caravel、carrack、vargueño、fluitschip、Dutch East India Company。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "法国/英国：Francis I、Cellini、Colbert、Louis XIV、Gobelins、Boulle、英国家具。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "德国印刷：Gutenberg、Fust/Schöffer、Dürer、Holbein、Luther、Koberger。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "意大利印刷：Subiaco、Jenson、Aldine、Ratdolt、Roman/Italic。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "法国印刷：Estienne、Tory、Garamond、Romain du roi。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "英国与低地国家印刷：Caxton、Plantin、Elzevir。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "希伯来印刷与后续进展：Garton、Soncino、Bomberg、报纸。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su010", "summary": "奥斯曼：Topkapi、Suleyman、saz、Iznik、金属/武器/船舶、书法、Muteferrika。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su011", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b011"], "loss_note": "无", "uncertainty": "低"}

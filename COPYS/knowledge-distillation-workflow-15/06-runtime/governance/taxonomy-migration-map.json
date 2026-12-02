@@ -1,0 +1,60 @@
+{
+  "status": "initialized",
+  "total_entries": 1,
+  "entries": [
+    {
+      "migration_id": "taxonomy-8-to-15-2026-12-02",
+      "date": "2026-12-02",
+      "from": [
+        "person",
+        "institution",
+        "place",
+        "work",
+        "publication",
+        "term",
+        "procedure",
+        "event"
+      ],
+      "to": [
+        "person",
+        "family",
+        "institution",
+        "political_entity",
+        "civilization",
+        "culture",
+        "place",
+        "building",
+        "work",
+        "publication",
+        "archive",
+        "term",
+        "idea",
+        "event",
+        "procedure"
+      ],
+      "added": [
+        "family",
+        "political_entity",
+        "civilization",
+        "culture",
+        "building",
+        "archive",
+        "idea"
+      ],
+      "restored": [
+        "idea"
+      ],
+      "retired": [],
+      "directory_map": {
+        "families": "family",
+        "political-entities": "political_entity",
+        "civilizations": "civilization",
+        "cultures": "culture",
+        "buildings": "building",
+        "archives": "archive",
+        "ideas": "idea"
+      },
+      "notes": "按《知识蒸馏系统搭建手册》十五类扩展；idea 由废弃类型恢复为正式类型，concepts / techniques / cases 继续废弃。"
+    }
+  ]
+}

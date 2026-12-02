@@ -1,0 +1,9 @@
+{"semantic_unit_id": "su001", "summary": "亚洲、非洲、美洲的区域发展、贸易与技术。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "中国：秦兵马俑模块化生产、汉漆器、宋瓷、纸币、火药、明轮战船。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "中国印刷与书法：蔡伦造纸、雕版《金刚经》、毕昇活字、王祯字盘、书法。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "日本：平安文化、假名、源氏物语、日本刀、书法三迹。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "印度：种姓、寺庙工艺、大马士革钢、朱罗/维什瓦卡玛、婆罗米/梵文。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "非洲：诺克、伊博乌科渥、伊斯兰传播、加纳/马里、班图铁器。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "拉丁美洲：萨巴特克、特奥蒂瓦坎、莫希、玛雅。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "北美洲：林地文化、多塞特/图勒、冰屋、海豹油灯。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}

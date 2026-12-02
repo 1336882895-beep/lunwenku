@@ -1,0 +1,8 @@
+{"semantic_unit_id": "su001", "summary": "古典时期、希腊/罗马/拜占庭文明与手工艺人的社会地位。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "希腊手工艺与发明：陶器、家具、机械、工程、战争器械。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "希腊文字：字母表、安色尔、莎草纸。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "罗马工艺品与工程：家具、玻璃、金属、水道、建筑。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "罗马标识、海报与字体：庞贝标识、石刻铭文、方块大写。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "欧洲铁器时代与迁徙：哈尔施塔特、拉坦诺、凯尔特、日耳曼。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "拜占庭：君士坦丁堡、基督教艺术、菲隆/希罗机械。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}

@@ -1,0 +1,44 @@
+{
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2019-margolin-world-design-ch8/source.md",
+      "sha256": "sha256:ad87763fde240bfdfd2474db205469cb239ff61d2388e52031e5cad390e4a0ca",
+      "role": "primary_text"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2019-margolin-world-design-ch8/source.md"
+    ]
+  },
+  "input_fingerprint": "sha256:6173bfa869aece4ec0f5e4d8da60609830567c50066ac9e15d5f834175db09b0",
+  "coverage": {
+    "source_blocks_total": 14,
+    "source_blocks_reviewed": 14,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 789,
+    "scope_lines_reviewed": 789
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-12-02T00:00:00Z",
+    "source_version": "sha256:6173bfa869aece4ec0f5e4d8da60609830567c50066ac9e15d5f834175db09b0",
+    "omission_count": 0,
+    "acceptance_boundary": "第8章正文 L1–L789，含标题、图注与书目；书目按 apparatus 排除。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:cc0e801b9b79eb0b698910c5d47ee9630443f17400e19ad9d480adb5e55b566a",
+    "semantic-units.jsonl": "sha256:4a050a4526fa266702c84221a8674da7d059fb8fe18d82840b6e2ce58cbc55dd",
+    "candidate-ledger.jsonl": "sha256:ffcf175de5f96d9779434ee3a4b28ecfa1ec022de52c9b170a335ad2c9057b2f",
+    "summary.md": "sha256:aae533efbcc999ee763ed1acf9c9c82f2fab9a7f833e01bad5a05ff2beb62b0c"
+  }
+}

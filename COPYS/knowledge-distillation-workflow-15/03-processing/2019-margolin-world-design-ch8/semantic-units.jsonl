@@ -1,0 +1,14 @@
+{"semantic_unit_id": "su001", "summary": "工业革命起源、工厂体系、劳动分工与设计分工。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "发明家、工程师、铁路：Trevithick、Stephenson、Brunel。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "英国家具：Adam、Chippendale、Hepplewhite、Sheraton、中国风。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "Boulton 与 Wedgwood：金属、陶瓷、新古典主义与营销。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "排版与印刷：Caslon、Baskerville、Bell、Bewick。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "展示字体与广告：Fat Face、Egyptian、Sans-serif、传单、海报。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "印刷技术创新：Stanhope、Koenig、Cowper、Senefelder 平版。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "Playfair 统计图表与印刷技术。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "法国：Sèvres、洛可可/新古典家具、Didot、Braille、Cugnot。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su010", "summary": "德国与奥地利：Biedermeier、Danhauser、Walbaum。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su011", "summary": "意大利：Bodoni 与帕尔玛皇家印刷厂。", "source_block_refs": ["b011"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su012", "summary": "俄罗斯：彼得大帝、帝国瓷器、俄式茶壶、印刷。", "source_block_refs": ["b012"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su013", "summary": "美国：Whitney、Colt、McCormick、Fulton、木刻活字。", "source_block_refs": ["b013"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su014", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b014"], "loss_note": "无", "uncertainty": "低"}

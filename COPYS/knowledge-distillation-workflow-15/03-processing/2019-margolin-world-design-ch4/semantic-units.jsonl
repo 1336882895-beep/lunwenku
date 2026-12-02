@@ -1,0 +1,9 @@
+{"semantic_unit_id": "su001", "summary": "中世纪欧洲与伊斯兰世界的技术、贸易与城市。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "中世纪欧洲手工艺与科技：马具、犁、水磨、风车、行会、纺织、眼镜。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "大教堂：哥特式、建造团队、巴黎/沙特尔/鲁昂。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "泥金手抄本：凯尔经、林迪斯法恩、贝里公爵时祷书、卡洛林小写。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "公共标志与纹章。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "伊斯兰书写：古兰经、阿拉伯语、库法体、六种笔法、书法家。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "伊斯兰手工艺品：金属、光瓷、阿尔巴雷洛、摩尔文化。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "伊斯兰工程：水钟、自动喷泉、水力风琴、巴努·穆萨、al-Jazari。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}

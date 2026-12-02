@@ -1,0 +1,44 @@
+{
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2019-margolin-world-design-ch6/source.md",
+      "sha256": "sha256:9fdfdd5f3443ab984e6ff1552d93187a448a4dda6696b7cd79edc941724abd25",
+      "role": "primary_text"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2019-margolin-world-design-ch6/source.md"
+    ]
+  },
+  "input_fingerprint": "sha256:441686dd113da8f1b3b4cf7e77ce5387627ca9d029c6b0ff8e3077379165d652",
+  "coverage": {
+    "source_blocks_total": 11,
+    "source_blocks_reviewed": 11,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 736,
+    "scope_lines_reviewed": 736
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-12-02T00:00:00Z",
+    "source_version": "sha256:441686dd113da8f1b3b4cf7e77ce5387627ca9d029c6b0ff8e3077379165d652",
+    "omission_count": 0,
+    "acceptance_boundary": "第6章正文 L1–L736，含标题、图注与书目；书目按 apparatus 排除。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f9fa7e403c203433af5355a1748c504f6f2ca1af59f0259745a47a379a3b6ebd",
+    "semantic-units.jsonl": "sha256:5df2837579d0e0b29481c6f790613f0dc9e561bef9856e27cc4483cdb29b7f3e",
+    "candidate-ledger.jsonl": "sha256:9fa472091de5446bde0b39725339a5507532790fad0854dbae326d5afc507834",
+    "summary.md": "sha256:c73e1ce3cd13d0f1f74cc735981c667b567db07ab9ddda573ddcdd944a18879d"
+  }
+}

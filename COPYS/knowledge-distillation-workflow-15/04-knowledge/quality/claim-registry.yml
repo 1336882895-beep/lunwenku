@@ -1,0 +1,1798 @@
+- claim_id: claim_wwi_first_mechanized_war
+  statement_zh: 第一次世界大战是汽车和飞机发明后的第一场机械化战争。
+  statement_en: World War I was the first mechanized war after the invention of automobiles and airplanes.
+  source:
+    doc_id: 2019-margolin-world-design-ch19
+    source_file: 02-sources/2019-margolin-world-design-ch19/source.md
+    source_span: L9
+  supports:
+  - 04-knowledge/units/events/world-war-i.md
+  - 04-knowledge/units/terms/mechanized-warfare.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_vickers_standard_1912
+  statement_zh: 1912年英国军队采用维氏枪为标准机枪。
+  statement_en: The British Army adopted the Vickers gun as its standard machine gun in 1912.
+  source:
+    doc_id: 2019-margolin-world-design-ch19
+    source_file: 02-sources/2019-margolin-world-design-ch19/source.md
+    source_span: L15
+  supports:
+  - 04-knowledge/units/works/vickers-gun.md
+  - 04-knowledge/units/institutions/british-army.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_tank_first_action_1916
+  statement_zh: 1916年末坦克首次投入行动，索姆河战役中马克I型坦克投入使用。
+  statement_en: Tanks first went into action in late 1916, with Mark I tanks committed at the Battle of the Somme.
+  source:
+    doc_id: 2019-margolin-world-design-ch19
+    source_file: 02-sources/2019-margolin-world-design-ch19/source.md
+    source_span: L19, L31
+  supports:
+  - 04-knowledge/units/works/mark-i-tank.md
+  - 04-knowledge/units/events/battle-of-the-somme.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_fokker_interrupter_gear
+  statement_zh: 福克E1首次安装使机枪射击与螺旋桨同步的射击协调装置。
+  statement_en: The Fokker E1 was the first aircraft fitted with an interrupter gear synchronizing machine-gun fire with the propeller.
+  source:
+    doc_id: 2019-margolin-world-design-ch19
+    source_file: 02-sources/2019-margolin-world-design-ch19/source.md
+    source_span: L49
+  supports:
+  - 04-knowledge/units/works/fokker-e1.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_us_2500_posters
+  statement_zh: 美国在一战期间制作的海报估计高达2,500幅。
+  statement_en: The United States produced an estimated 2,500 posters during World War I.
+  source:
+    doc_id: 2019-margolin-world-design-ch19
+    source_file: 02-sources/2019-margolin-world-design-ch19/source.md
+    source_span: L71
+  supports:
+  - 04-knowledge/units/institutions/committee-on-public-information.md
+  - 04-knowledge/units/cultures/american-poster-style.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_blackletter_national_identity
+  statement_zh: 德国宣传者宣称黑字母比罗马字母更适合战时使用，具有强烈的民族认同感。
+  statement_en: German propagandists claimed blackletter was more suitable for wartime use and carried a strong sense of national identity.
+  source:
+    doc_id: 2019-margolin-world-design-ch19
+    source_file: 02-sources/2019-margolin-world-design-ch19/source.md
+    source_span: L79
+  supports:
+  - 04-knowledge/units/terms/german-blackletter.md
+  - 04-knowledge/units/ideas/blackletter-as-national-identity.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_futurist_manifesto_1909
+  statement_zh: 1909年2月20日，马里内蒂在巴黎《费加罗报》发表未来主义宣言。
+  statement_en: On 20 February 1909, Marinetti published the Futurist Manifesto in Le Figaro in Paris.
+  source:
+    doc_id: 2019-margolin-world-design-ch18
+    source_file: 02-sources/2019-margolin-world-design-ch18/source.md
+    source_span: L185, L363
+  supports:
+  - 04-knowledge/units/events/futurist-manifesto-published.md
+  - 04-knowledge/units/publications/futurist-manifesto.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_armory_show_1913
+  statement_zh: 1913年纽约军械库展览展出杜尚《下楼梯的裸女》，引起哗然。
+  statement_en: The 1913 Armory Show in New York exhibited Duchamp's Nude Descending a Staircase and caused a scandal.
+  source:
+    doc_id: 2019-margolin-world-design-ch18
+    source_file: 02-sources/2019-margolin-world-design-ch18/source.md
+    source_span: L509
+  supports:
+  - 04-knowledge/units/events/armory-show.md
+  - 04-knowledge/units/works/nude-descending-a-staircase.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_cabaret_voltaire_1916
+  statement_zh: 1916年，雨果·鲍尔与艾美·亨宁在苏黎世创立伏尔泰酒馆，成为达达运动起点。
+  statement_en: In 1916 Hugo Ball and Emmy Hennings founded Cabaret Voltaire in Zurich, a starting point of Dada.
+  source:
+    doc_id: 2019-margolin-world-design-ch18
+    source_file: 02-sources/2019-margolin-world-design-ch18/source.md
+    source_span: L484
+  supports:
+  - 04-knowledge/units/events/cabaret-voltaire-founded.md
+  - 04-knowledge/units/institutions/cabaret-voltaire.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_dada_manifesto_1918
+  statement_zh: 1918年，扎拉在《达达》第3期发表达达宣言。
+  statement_en: In 1918 Tzara published the Dada Manifesto in Dada 3.
+  source:
+    doc_id: 2019-margolin-world-design-ch18
+    source_file: 02-sources/2019-margolin-world-design-ch18/source.md
+    source_span: L490
+  supports:
+  - 04-knowledge/units/events/dada-3-and-dada-manifesto.md
+  - 04-knowledge/units/publications/dada-manifesto.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_russian_futurist_slap_1912
+  statement_zh: 1912年，俄国未来主义者发表《一个公众品位的耳光》，驳斥普希金、陀思妥耶夫斯基与托尔斯泰。
+  statement_en: In 1912 the Russian Futurists published A Slap in the Face of Public Taste, rejecting Pushkin, Dostoevsky, and Tolstoy.
+  source:
+    doc_id: 2019-margolin-world-design-ch18
+    source_file: 02-sources/2019-margolin-world-design-ch18/source.md
+    source_span: L438
+  supports:
+  - 04-knowledge/units/events/russian-futurist-slap.md
+  - 04-knowledge/units/publications/a-slap-in-the-face-of-public-taste.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_blast_1914
+  statement_zh: 1914年，刘易斯在伦敦创办《爆炸》，发表旋涡主义宣言。
+  statement_en: In 1914 Wyndham Lewis founded Blast in London and published the Vorticist manifesto.
+  source:
+    doc_id: 2019-margolin-world-design-ch18
+    source_file: 02-sources/2019-margolin-world-design-ch18/source.md
+    source_span: L465
+  supports:
+  - 04-knowledge/units/events/blast-founded.md
+  - 04-knowledge/units/institutions/blast.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_benz_1886
+  statement_zh: 1886年，卡尔·本茨制造三轮燃油汽车。
+  statement_en: In 1886 Karl Benz built a three-wheeled petrol motor car.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L28–L30
+  supports:
+  - 04-knowledge/units/persons/karl-benz.md
+  - 04-knowledge/units/works/benz-three-wheeled-motor-car.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_model_t_1908
+  statement_zh: 1908年，福特推出T型车，使汽车成为中产阶级可负担的大量生产商品。
+  statement_en: In 1908 Ford introduced the Model T, making the car an affordable mass-produced good for the middle class.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L88–L90
+  supports:
+  - 04-knowledge/units/persons/henry-ford.md
+  - 04-knowledge/units/works/ford-model-t.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_highland_park_1913
+  statement_zh: 1913年，福特在高地公园工厂推广移动装配流水线，底盘组装时间从12小时降至3小时以下。
+  statement_en: In 1913 Ford introduced the moving assembly line at Highland Park, cutting chassis assembly from 12 hours to under 3 hours.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L92–L95
+  supports:
+  - 04-knowledge/units/works/ford-highland-park-assembly-line-facility.md
+  - 04-knowledge/units/procedures/assembly-line-production.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_wright_first_flight_1903
+  statement_zh: 1903年，莱特兄弟完成第一架动力飞机飞行。
+  statement_en: In 1903 the Wright brothers achieved the first powered airplane flight.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L109
+  supports:
+  - 04-knowledge/units/works/wright-flyer.md
+  - 04-knowledge/units/events/wright-brothers-first-flight.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_werkbund_1907
+  statement_zh: 1907年，德意志制造联盟在慕尼黑成立。
+  statement_en: The Deutscher Werkbund was founded in Munich in 1907.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L127
+  supports:
+  - 04-knowledge/units/institutions/deutscher-werkbund.md
+  - 04-knowledge/units/events/deutscher-werkbund-founded.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_aeg_behrens_1907
+  statement_zh: 1907年，AEG聘请彼得·贝伦斯担任艺术总监。
+  statement_en: In 1907 AEG appointed Peter Behrens as artistic director.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L151
+  supports:
+  - 04-knowledge/units/institutions/aeg.md
+  - 04-knowledge/units/events/aeg-hires-peter-behrens.md
+  - 04-knowledge/units/persons/peter-behrens.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_werkbund_debate_1914
+  statement_zh: 1914年，德意志制造联盟围绕标准化与自由创作展开辩论。
+  statement_en: In 1914 the Deutscher Werkbund debated standardization versus free artistic creation.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L187–L189
+  supports:
+  - 04-knowledge/units/events/werkbund-debate-of-1914.md
+  - 04-knowledge/units/ideas/standardization-vs-free-creation.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_johnston_railway_type_1916
+  statement_zh: 1916年，爱德华·约翰斯顿为伦敦地铁设计铁路体。
+  statement_en: In 1916 Edward Johnston designed the Railway type for London Underground.
+  source:
+    doc_id: 2019-margolin-world-design-ch17
+    source_file: 02-sources/2019-margolin-world-design-ch17/source.md
+    source_span: L371
+  supports:
+  - 04-knowledge/units/works/johnston-railway-type.md
+  - 04-knowledge/units/events/johnston-railway-type-introduced.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_indian_rebellion_1857
+  statement_zh: 1857年印度兵变挑战英国东印度公司统治，1859年英国建立对印度次大陆的完全统治。
+  statement_en: The Indian Rebellion of 1857 challenged East India Company rule; by 1859 Britain established full control over the Indian subcontinent.
+  source:
+    doc_id: 2019-margolin-world-design-ch16
+    source_file: 02-sources/2019-margolin-world-design-ch16/source.md
+    source_span: L25–L31
+  supports:
+  - 04-knowledge/units/events/indian-rebellion-of-1857.md
+  - 04-knowledge/units/political-entities/british-india.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_jaipur_exhibition_1883
+  statement_zh: 1883年斋浦尔展览持续两个月，展出约7,000件印度手工艺品。
+  statement_en: The 1883 Jaipur Exhibition lasted two months and displayed about 7,000 Indian craft objects.
+  source:
+    doc_id: 2019-margolin-world-design-ch16
+    source_file: 02-sources/2019-margolin-world-design-ch16/source.md
+    source_span: L84
+  supports:
+  - 04-knowledge/units/events/jaipur-exhibition.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_colonial_indian_exhibition_1886
+  statement_zh: 1886年伦敦殖民文化与印度文明展会吸引550万参观者。
+  statement_en: The 1886 Colonial and Indian Exhibition in London attracted 5.5 million visitors.
+  source:
+    doc_id: 2019-margolin-world-design-ch16
+    source_file: 02-sources/2019-margolin-world-design-ch16/source.md
+    source_span: L86
+  supports:
+  - 04-knowledge/units/events/colonial-and-indian-exhibition.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_indian_industrial_conference_1891
+  statement_zh: 1891年印度工业会议召开，随后成立印度工业协会。
+  statement_en: The Indian Industrial Conference met in 1891 and led to the founding of the Indian Industrial Association.
+  source:
+    doc_id: 2019-margolin-world-design-ch16
+    source_file: 02-sources/2019-margolin-world-design-ch16/source.md
+    source_span: L103
+  supports:
+  - 04-knowledge/units/events/indian-industrial-conference.md
+  - 04-knowledge/units/institutions/indian-industrial-association.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_hanoi_exposition_1902
+  statement_zh: 1902年法国在河内举办世界博览会，可能是首次在非工业化国家举办的博览会。
+  statement_en: France held a world's fair in Hanoi in 1902, possibly the first in a non-industrialized country.
+  source:
+    doc_id: 2019-margolin-world-design-ch16
+    source_file: 02-sources/2019-margolin-world-design-ch16/source.md
+    source_span: L209
+  supports:
+  - 04-knowledge/units/events/hanoi-exposition-2.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_semarang_exhibition_1914
+  statement_zh: 1914年荷兰在爪哇三宝垄举办殖民地博览会，展示其殖民统治成就。
+  statement_en: In 1914 the Dutch held a colonial exhibition in Semarang, Java, celebrating colonial rule.
+  source:
+    doc_id: 2019-margolin-world-design-ch16
+    source_file: 02-sources/2019-margolin-world-design-ch16/source.md
+    source_span: L219
+  supports:
+  - 04-knowledge/units/events/semarang-colonial-exhibition-2.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_union_south_africa_1910
+  statement_zh: 1910年英国国会建立南非联邦，成为自治的独立州。
+  statement_en: In 1910 the British Parliament established the Union of South Africa as a self-governing dominion.
+  source:
+    doc_id: 2019-margolin-world-design-ch16
+    source_file: 02-sources/2019-margolin-world-design-ch16/source.md
+    source_span: L181
+  supports:
+  - 04-knowledge/units/events/union-of-south-africa.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_latin_american_independence_1810
+  statement_zh: 1810年起，拉丁美洲殖民地陆续脱离西班牙和葡萄牙统治，建立独立国家。
+  statement_en: From 1810, Latin American colonies began to break away from Spanish and Portuguese rule and establish independent states.
+  source:
+    doc_id: 2019-margolin-world-design-ch15
+    source_file: 02-sources/2019-margolin-world-design-ch15/source.md
+    source_span: L10
+  supports:
+  - 04-knowledge/units/events/latin-american-independence.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_meiji_restoration_1867
+  statement_zh: 1867年明治天皇复位，日本开始快速西化与工业化。
+  statement_en: In 1867 the Meiji Emperor was restored, launching rapid Westernization and industrialization in Japan.
+  source:
+    doc_id: 2019-margolin-world-design-ch15
+    source_file: 02-sources/2019-margolin-world-design-ch15/source.md
+    source_span: L270
+  supports:
+  - 04-knowledge/units/events/meiji-restoration.md
+  - 04-knowledge/units/cultures/meiji-westernization.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_opium_war_1840
+  statement_zh: 1840—1842年鸦片战争后签订《南京条约》，香港成为英国殖民地并开放五个通商口岸。
+  statement_en: After the Opium War of 1840–1842, the Treaty of Nanjing ceded Hong Kong to Britain and opened five treaty ports.
+  source:
+    doc_id: 2019-margolin-world-design-ch15
+    source_file: 02-sources/2019-margolin-world-design-ch15/source.md
+    source_span: L352
+  supports:
+  - 04-knowledge/units/events/opium-war.md
+  - 04-knowledge/units/places/hong-kong.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_nanyang_exposition_1910
+  statement_zh: 1910年清政府在南京举办南洋劝业会，吸引14个国家参展。
+  statement_en: In 1910 the Qing government held the Nanyang Industrial Exposition in Nanjing, attracting exhibits from 14 countries.
+  source:
+    doc_id: 2019-margolin-world-design-ch15
+    source_file: 02-sources/2019-margolin-world-design-ch15/source.md
+    source_span: L372
+  supports:
+  - 04-knowledge/units/events/nanyang-industrial-exposition.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_ottoman_exhibition_1863
+  statement_zh: 1863年奥斯曼帝国在伊斯坦布尔举办博览会，展示其经济实力与现代化。
+  statement_en: In 1863 the Ottoman Empire held an exhibition in Istanbul to display its economic strength and modernization.
+  source:
+    doc_id: 2019-margolin-world-design-ch15
+    source_file: 02-sources/2019-margolin-world-design-ch15/source.md
+    source_span: L442
+  supports:
+  - 04-knowledge/units/events/ottoman-exhibition-of-1863.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_napoleon_egypt_1798
+  statement_zh: 1798年拿破仑入侵埃及，随军带去印刷机与学者，促成《描述埃及》的出版。
+  statement_en: Napoleon invaded Egypt in 1798, bringing printing presses and scholars, which led to the publication of Description de l'Égypte.
+  source:
+    doc_id: 2019-margolin-world-design-ch15
+    source_file: 02-sources/2019-margolin-world-design-ch15/source.md
+    source_span: L446
+  supports:
+  - 04-knowledge/units/events/napoleons-invasion-of-egypt.md
+  - 04-knowledge/units/publications/description-de-l-egypte.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_canadian_confederation_1867
+  statement_zh: 1867年加拿大联邦成立，安大略、魁北克及原有一些省份统一为加拿大自治领。
+  statement_en: In 1867 the Canadian Confederation united Ontario, Quebec, and other provinces as the Dominion of Canada.
+  source:
+    doc_id: 2019-margolin-world-design-ch14
+    source_file: 02-sources/2019-margolin-world-design-ch14/source.md
+    source_span: L19
+  supports:
+  - 04-knowledge/units/events/canadian-confederation.md
+  - 04-knowledge/units/political-entities/dominion-of-canada.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_cpr_completed_1885
+  statement_zh: 加拿大太平洋铁路1881年开工，1885年完工，成为首条横贯加拿大的铁路。
+  statement_en: The Canadian Pacific Railway began in 1881 and was completed in 1885, becoming Canada's first transcontinental railway.
+  source:
+    doc_id: 2019-margolin-world-design-ch14
+    source_file: 02-sources/2019-margolin-world-design-ch14/source.md
+    source_span: L25
+  supports:
+  - 04-knowledge/units/events/canadian-pacific-railway-completed.md
+  - 04-knowledge/units/institutions/canadian-pacific-railway.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_australian_federation_1901
+  statement_zh: 1901年澳大利亚各殖民地成立联邦，成为独立国家。
+  statement_en: In 1901 the Australian colonies federated to become an independent nation.
+  source:
+    doc_id: 2019-margolin-world-design-ch14
+    source_file: 02-sources/2019-margolin-world-design-ch14/source.md
+    source_span: L120
+  supports:
+  - 04-knowledge/units/events/australian-federation.md
+  - 04-knowledge/units/political-entities/commonwealth-of-australia.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_treaty_waitangi_1840
+  statement_zh: 1840年英国王室与毛利酋长签署《怀唐伊条约》，新西兰成为英国殖民地。
+  statement_en: In 1840 the British Crown and Māori chiefs signed the Treaty of Waitangi, making New Zealand a British colony.
+  source:
+    doc_id: 2019-margolin-world-design-ch14
+    source_file: 02-sources/2019-margolin-world-design-ch14/source.md
+    source_span: L277
+  supports:
+  - 04-knowledge/units/events/treaty-of-waitangi-signed.md
+  - 04-knowledge/units/political-entities/colony-of-new-zealand.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_frozen_meat_1882
+  statement_zh: 1882年达尼丁号首次将新西兰冻肉成功运抵欧洲。
+  statement_en: In 1882 the Dunedin successfully shipped the first frozen meat from New Zealand to Europe.
+  source:
+    doc_id: 2019-margolin-world-design-ch14
+    source_file: 02-sources/2019-margolin-world-design-ch14/source.md
+    source_span: L281
+  supports:
+  - 04-knowledge/units/events/first-frozen-meat-shipment.md
+  - 04-knowledge/units/procedures/frozen-meat-export.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_dunedin_exhibition_1865
+  statement_zh: 1865年达尼丁举办新西兰博览会，展出1,500多件展品。
+  statement_en: The 1865 Dunedin New Zealand Exhibition displayed more than 1,500 objects.
+  source:
+    doc_id: 2019-margolin-world-design-ch14
+    source_file: 02-sources/2019-margolin-world-design-ch14/source.md
+    source_span: L297
+  supports:
+  - 04-knowledge/units/events/dunedin-new-zealand-exhibition.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_melbourne_centennial_1888
+  statement_zh: 1888年墨尔本百年国际展展示澳大利亚在家具、玻璃、陶瓷、染织和机械等领域的成就。
+  statement_en: The 1888 Melbourne Centennial International Exhibition displayed Australian achievements in furniture, glass, ceramics, textiles, and machinery.
+  source:
+    doc_id: 2019-margolin-world-design-ch14
+    source_file: 02-sources/2019-margolin-world-design-ch14/source.md
+    source_span: L201
+  supports:
+  - 04-knowledge/units/events/melbourne-centennial-international-exhibition.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_ny_crystal_palace_1853
+  statement_zh: 1853年纽约水晶宫展览仿效伦敦水晶宫，展示美国机器与产品。
+  statement_en: The 1853 New York Crystal Palace exhibition followed London's Crystal Palace and displayed American machines and products.
+  source:
+    doc_id: 2019-margolin-world-design-ch13
+    source_file: 02-sources/2019-margolin-world-design-ch13/source.md
+    source_span: L48
+  supports:
+  - 04-knowledge/units/events/new-york-crystal-palace-exhibition.md
+  - 04-knowledge/units/buildings/new-york-crystal-palace.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_centennial_1876
+  statement_zh: 1876年费城百年博览会吸引13,720个国内外参展者，科利斯蒸汽机为象征。
+  statement_en: The 1876 Philadelphia Centennial Exhibition drew 13,720 exhibitors, with the Corliss steam engine as its symbol.
+  source:
+    doc_id: 2019-margolin-world-design-ch13
+    source_file: 02-sources/2019-margolin-world-design-ch13/source.md
+    source_span: L66–L68
+  supports:
+  - 04-knowledge/units/events/centennial-exhibition.md
+  - 04-knowledge/units/works/corliss-steam-engine.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_columbian_1893
+  statement_zh: 1893年芝加哥世界哥伦比亚博览会标志电气时代开始，西屋电气建造世界最大发电厂。
+  statement_en: The 1893 World's Columbian Exposition in Chicago marked the beginning of the electrical age, with Westinghouse building the world's largest power plant.
+  source:
+    doc_id: 2019-margolin-world-design-ch13
+    source_file: 02-sources/2019-margolin-world-design-ch13/source.md
+    source_span: L444–L448
+  supports:
+  - 04-knowledge/units/events/worlds-columbian-exposition-1893.md
+  - 04-knowledge/units/institutions/worlds-columbian-exposition-organization.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_civil_war_1861_1865
+  statement_zh: 1861—1865年美国南北战争以北方胜利告终，推动美国工业化与统一市场。
+  statement_en: The American Civil War (1861–1865) ended in Union victory and accelerated American industrialization and the national market.
+  source:
+    doc_id: 2019-margolin-world-design-ch13
+    source_file: 02-sources/2019-margolin-world-design-ch13/source.md
+    source_span: L8
+  supports:
+  - 04-knowledge/units/events/american-civil-war.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_bell_patent_1876
+  statement_zh: 1876年贝尔获得美国电话专利，并在费城百年博览会上演示电话。
+  statement_en: In 1876 Bell obtained the U.S. telephone patent and demonstrated the telephone at the Philadelphia Centennial Exhibition.
+  source:
+    doc_id: 2019-margolin-world-design-ch13
+    source_file: 02-sources/2019-margolin-world-design-ch13/source.md
+    source_span: L360
+  supports:
+  - 04-knowledge/units/events/bell-telephone-patent.md
+  - 04-knowledge/units/persons/alexander-graham-bell.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_edison_lamp_1879
+  statement_zh: 1879年爱迪生首次展示碳丝玻璃灯泡。
+  statement_en: In 1879 Edison first demonstrated a carbon-filament glass incandescent lamp.
+  source:
+    doc_id: 2019-margolin-world-design-ch13
+    source_file: 02-sources/2019-margolin-world-design-ch13/source.md
+    source_span: L366
+  supports:
+  - 04-knowledge/units/events/edison-demonstrates-incandescent-lamp.md
+  - 04-knowledge/units/persons/thomas-alva-edison.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_kodak_brownie_1900
+  statement_zh: 1900年伊士曼柯达推出布朗尼儿童相机，并建立地方暗室网络。
+  statement_en: In 1900 Eastman Kodak introduced the Brownie camera and built a network of local darkrooms.
+  source:
+    doc_id: 2019-margolin-world-design-ch13
+    source_file: 02-sources/2019-margolin-world-design-ch13/source.md
+    source_span: L370
+  supports:
+  - 04-knowledge/units/works/kodak-brownie.md
+  - 04-knowledge/units/persons/george-eastman.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_bing_lart_nouveau_1895
+  statement_zh: 1895年宾在巴黎开设“新艺术”（L'Art Nouveau）商店，使该术语广泛传播。
+  statement_en: In 1895 Siegfried Bing opened L'Art Nouveau in Paris, spreading the term widely.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L121
+  supports:
+  - 04-knowledge/units/events/bing-opens-lart-nouveau.md
+  - 04-knowledge/units/institutions/lart-nouveau.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_vienna_secession_1897
+  statement_zh: 1897年克里姆特、奥布里兹、霍夫曼与穆萨等成立维也纳分离派。
+  statement_en: In 1897 Klimt, Olbrich, Hoffmann, Moser, and others founded the Vienna Secession.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L385
+  supports:
+  - 04-knowledge/units/events/vienna-secession-founded.md
+  - 04-knowledge/units/institutions/vienna-secession.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_wiener_werkstatte_1903
+  statement_zh: 1903年霍夫曼、穆萨与瓦尔恩多弗创立维也纳工作室。
+  statement_en: In 1903 Hoffmann, Moser, and Wärndorfer founded the Wiener Werkstätte.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L397
+  supports:
+  - 04-knowledge/units/events/wiener-werkstatte-founded.md
+  - 04-knowledge/units/institutions/wiener-werkstatte.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_glasgow_school_1896
+  statement_zh: 1896年麦金托什赢得新格拉斯哥艺术学院大楼设计项目。
+  statement_en: In 1896 Mackintosh won the competition for the new Glasgow School of Art building.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L258
+  supports:
+  - 04-knowledge/units/events/glasgow-school-of-art-commission.md
+  - 04-knowledge/units/buildings/glasgow-school-of-art-building.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_darmstadt_colony_1899
+  statement_zh: 1898—1899年黑森大公在达姆施塔特建立艺术家领地。
+  statement_en: In 1898–1899 the Grand Duke of Hesse founded the Darmstadt Artists' Colony.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L375
+  supports:
+  - 04-knowledge/units/events/darmstadt-artists-colony-founded.md
+  - 04-knowledge/units/institutions/darmstadt-artists-colony.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_turin_exhibition_1902
+  statement_zh: 1902年都灵举办重要装饰艺术展览，布加迪“蜗牛屋”获金牌。
+  statement_en: Turin held a major decorative arts exhibition in 1902, where Bugatti's Snail Room won a gold medal.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L515
+  supports:
+  - 04-knowledge/units/events/turin-exhibition.md
+  - 04-knowledge/units/works/snail-room.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_sagrada_familia_1883
+  statement_zh: 高迪从1883年起主持圣家族大教堂工程，直至1926年去世。
+  statement_en: Gaudí worked on the Sagrada Família from 1883 until his death in 1926.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L534
+  supports:
+  - 04-knowledge/units/events/sagrada-familia-construction.md
+  - 04-knowledge/units/buildings/sagrada-familia.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_ballets_russes_1909
+  statement_zh: 1909年佳吉列夫在巴黎首演俄罗斯芭蕾舞团，引入异域舞台与服装设计。
+  statement_en: In 1909 Diaghilev premiered the Ballets Russes in Paris, introducing exotic stage and costume design.
+  source:
+    doc_id: 2019-margolin-world-design-ch12
+    source_file: 02-sources/2019-margolin-world-design-ch12/source.md
+    source_span: L495
+  supports:
+  - 04-knowledge/units/events/ballets-russes-paris-premiere.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_paris_1855
+  statement_zh: 1855年法国举办第一次世界博览会，强调艺术特色与法国文明。
+  statement_en: France held its first world's fair in 1855, emphasizing art and French civilization.
+  source:
+    doc_id: 2019-margolin-world-design-ch11
+    source_file: 02-sources/2019-margolin-world-design-ch11/source.md
+    source_span: L15
+  supports:
+  - 04-knowledge/units/events/frances-1855-worlds-fair.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_paris_1867
+  statement_zh: 1867年巴黎世博会突出廉价住房、家具与工具设计，将焦点转向设计的社会目的。
+  statement_en: The 1867 Paris fair highlighted cheap housing, furniture, and tools, shifting focus to the social purpose of design.
+  source:
+    doc_id: 2019-margolin-world-design-ch11
+    source_file: 02-sources/2019-margolin-world-design-ch11/source.md
+    source_span: L28
+  supports:
+  - 04-knowledge/units/events/frances-1867-worlds-fair.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_paris_1878
+  statement_zh: 1878年巴黎世博会以铁与玻璃的机械馆展示法国工程能力。
+  statement_en: The 1878 Paris fair displayed French engineering through the iron-and-glass Galerie des Machines.
+  source:
+    doc_id: 2019-margolin-world-design-ch11
+    source_file: 02-sources/2019-margolin-world-design-ch11/source.md
+    source_span: L32
+  supports:
+  - 04-knowledge/units/events/frances-1878-worlds-fair.md
+  - 04-knowledge/units/buildings/galerie-des-machines.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_paris_1889
+  statement_zh: 1889年巴黎世博会以埃菲尔铁塔和机械馆为技术象征。
+  statement_en: The 1889 Paris fair was symbolized by the Eiffel Tower and the Galerie des Machines.
+  source:
+    doc_id: 2019-margolin-world-design-ch11
+    source_file: 02-sources/2019-margolin-world-design-ch11/source.md
+    source_span: L34
+  supports:
+  - 04-knowledge/units/events/frances-1889-worlds-fair.md
+  - 04-knowledge/units/buildings/eiffel-tower.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_vienna_1873
+  statement_zh: 1873年维也纳世界博览会在环城大道建设期间举办，强调近东、中东与亚洲参与。
+  statement_en: The 1873 Vienna world's fair was held during the construction of the Ringstrasse and featured broad Near Eastern, Middle Eastern, and Asian participation.
+  source:
+    doc_id: 2019-margolin-world-design-ch11
+    source_file: 02-sources/2019-margolin-world-design-ch11/source.md
+    source_span: L166
+  supports:
+  - 04-knowledge/units/events/vienna-1873-worlds-fair.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_greek_independence_1821
+  statement_zh: 1821年希腊独立战争开始，1832年希腊成为主权国家。
+  statement_en: The Greek War of Independence began in 1821, and Greece became a sovereign state in 1832.
+  source:
+    doc_id: 2019-margolin-world-design-ch11
+    source_file: 02-sources/2019-margolin-world-design-ch11/source.md
+    source_span: L312
+  supports:
+  - 04-knowledge/units/events/greek-war-of-independence.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_greek_olympia_1859
+  statement_zh: 1859年雅典举办第一届奥林匹亚国家展览，推销希腊工农业产品。
+  statement_en: The first Olympia national exhibition was held in Athens in 1859 to promote Greek industrial and agricultural products.
+  source:
+    doc_id: 2019-margolin-world-design-ch11
+    source_file: 02-sources/2019-margolin-world-design-ch11/source.md
+    source_span: L334
+  supports:
+  - 04-knowledge/units/events/greek-olympia-national-exhibitions.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_morris_company_1861
+  statement_zh: 1861年莫里斯与马歇尔、福克纳成立商行，后成为莫里斯公司。
+  statement_en: In 1861 Morris, Marshall, Faulkner and Co. was founded and later became Morris & Co.
+  source:
+    doc_id: 2019-margolin-world-design-ch10
+    source_file: 02-sources/2019-margolin-world-design-ch10/source.md
+    source_span: L45
+  supports:
+  - 04-knowledge/units/events/morris-marshall-faulkner-and-co-founded.md
+  - 04-knowledge/units/institutions/morris-marshall-faulkner-and-co.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_arts_crafts_exhibition_1887
+  statement_zh: 1887年“艺术与手工艺”被采纳为展览协会名称，标志运动正式命名。
+  statement_en: In 1887 the term Arts and Crafts was adopted in the name of the exhibition society, formally naming the movement.
+  source:
+    doc_id: 2019-margolin-world-design-ch10
+    source_file: 02-sources/2019-margolin-world-design-ch10/source.md
+    source_span: L33
+  supports:
+  - 04-knowledge/units/events/arts-and-crafts-exhibition-society-founded.md
+  - 04-knowledge/units/institutions/arts-and-crafts-exhibition-society.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_art_workers_guild_1884
+  statement_zh: 1884年一群年轻设计师成立艺术工作者协会。
+  statement_en: In 1884 a group of young designers founded the Art Workers' Guild.
+  source:
+    doc_id: 2019-margolin-world-design-ch10
+    source_file: 02-sources/2019-margolin-world-design-ch10/source.md
+    source_span: L181
+  supports:
+  - 04-knowledge/units/events/art-workers-guild-founded.md
+  - 04-knowledge/units/institutions/art-workers-guild.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_guild_school_handicraft_1888
+  statement_zh: 1888年阿什比创办手工艺行会与学校。
+  statement_en: In 1888 C. R. Ashbee founded the Guild and School of Handicraft.
+  source:
+    doc_id: 2019-margolin-world-design-ch10
+    source_file: 02-sources/2019-margolin-world-design-ch10/source.md
+    source_span: L193
+  supports:
+  - 04-knowledge/units/events/guild-and-school-of-handicraft-founded.md
+  - 04-knowledge/units/institutions/guild-and-school-of-handicraft.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_kelmscott_1891
+  statement_zh: 1891年莫里斯成立凯尔姆斯哥特印刷厂。
+  statement_en: In 1891 Morris founded the Kelmscott Press.
+  source:
+    doc_id: 2019-margolin-world-design-ch10
+    source_file: 02-sources/2019-margolin-world-design-ch10/source.md
+    source_span: L260
+  supports:
+  - 04-knowledge/units/events/kelmscott-press-founded.md
+  - 04-knowledge/units/institutions/kelmscott-press.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_hobby_horse_1884
+  statement_zh: 1884年世纪行会创办《木马》季刊，成为英国第一本自觉设计的小杂志。
+  statement_en: In 1884 the Century Guild launched The Hobby Horse, the first consciously designed little magazine in Britain.
+  source:
+    doc_id: 2019-margolin-world-design-ch10
+    source_file: 02-sources/2019-margolin-world-design-ch10/source.md
+    source_span: L249
+  supports:
+  - 04-knowledge/units/events/the-hobby-horse-founded.md
+  - 04-knowledge/units/publications/the-hobby-horse.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_overseas_arts_crafts_1891
+  statement_zh: 1891年艺术与手工艺展览协会在布鲁塞尔举办首次海外展。
+  statement_en: In 1891 the Arts and Crafts Exhibition Society held its first overseas exhibition in Brussels.
+  source:
+    doc_id: 2019-margolin-world-design-ch10
+    source_file: 02-sources/2019-margolin-world-design-ch10/source.md
+    source_span: L329
+  supports:
+  - 04-knowledge/units/events/first-overseas-arts-and-crafts-exhibition.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_select_committee_1835
+  statement_zh: 1835年英国成立艺术与制造特选委员会，调查并改革英国设计。
+  statement_en: In 1835 Britain established the Select Committee on Arts and Manufactures to investigate and reform British design.
+  source:
+    doc_id: 2019-margolin-world-design-ch9
+    source_file: 02-sources/2019-margolin-world-design-ch9/source.md
+    source_span: L15
+  supports:
+  - 04-knowledge/units/events/select-committee-on-arts-and-manufactures-established.md
+  - 04-knowledge/units/institutions/select-committee-on-arts-and-manufactures.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_first_design_school_1837
+  statement_zh: 1837年英国第一所政府设计学校在伦敦开学。
+  statement_en: In 1837 the first government School of Design opened in London.
+  source:
+    doc_id: 2019-margolin-world-design-ch9
+    source_file: 02-sources/2019-margolin-world-design-ch9/source.md
+    source_span: L19
+  supports:
+  - 04-knowledge/units/events/first-design-school-opens.md
+  - 04-knowledge/units/institutions/government-school-of-design.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_great_exhibition_1851
+  statement_zh: 1851年5月万国工业博览会在伦敦水晶宫开幕，约14,000名参展商。
+  statement_en: The Great Exhibition opened in the Crystal Palace, London, in May 1851 with about 14,000 exhibitors.
+  source:
+    doc_id: 2019-margolin-world-design-ch9
+    source_file: 02-sources/2019-margolin-world-design-ch9/source.md
+    source_span: L7, L73
+  supports:
+  - 04-knowledge/units/events/great-exhibition-opens.md
+  - 04-knowledge/units/buildings/crystal-palace.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_grammar_ornament_1856
+  statement_zh: 1856年欧文·琼斯出版《装饰法则》，提出37条装饰原则。
+  statement_en: In 1856 Owen Jones published The Grammar of Ornament with 37 principles of ornament.
+  source:
+    doc_id: 2019-margolin-world-design-ch9
+    source_file: 02-sources/2019-margolin-world-design-ch9/source.md
+    source_span: L99
+  supports:
+  - 04-knowledge/units/publications/the-grammar-of-ornament.md
+  - 04-knowledge/units/persons/owen-jones.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_rover_safety_1885
+  statement_zh: 1885年斯塔里与萨顿公司在考文垂推出“安全漫游者”自行车。
+  statement_en: In 1885 Starley & Sutton introduced the Rover Safety bicycle in Coventry.
+  source:
+    doc_id: 2019-margolin-world-design-ch9
+    source_file: 02-sources/2019-margolin-world-design-ch9/source.md
+    source_span: L131
+  supports:
+  - 04-knowledge/units/works/rover-safety-bicycle.md
+  - 04-knowledge/units/events/rover-safety-bicycle-introduced.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_hms_warrior_1861
+  statement_zh: 1861年泰晤士钢铁公司建造铁制船身的三桅帆船勇士号。
+  statement_en: In 1861 the Thames Ironworks built HMS Warrior, an iron-hulled three-masted warship.
+  source:
+    doc_id: 2019-margolin-world-design-ch9
+    source_file: 02-sources/2019-margolin-world-design-ch9/source.md
+    source_span: L154
+  supports:
+  - 04-knowledge/units/works/hms-warrior.md
+  - 04-knowledge/units/events/hms-warrior-built.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_illustrated_london_news_1842
+  statement_zh: 1842年《伦敦新闻画报》创刊，成为英国第一份带插图周刊。
+  statement_en: The Illustrated London News was founded in 1842 as Britain's first illustrated weekly.
+  source:
+    doc_id: 2019-margolin-world-design-ch9
+    source_file: 02-sources/2019-margolin-world-design-ch9/source.md
+    source_span: L173
+  supports:
+  - 04-knowledge/units/events/the-illustrated-london-news-founded.md
+  - 04-knowledge/units/publications/the-illustrated-london-news.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_darby_coke_1709
+  statement_zh: 1709年达比在煤溪谷高炉中成功使用焦炭炼铁。
+  statement_en: In 1709 Abraham Darby successfully smelted iron with coke at Coalbrookdale.
+  source:
+    doc_id: 2019-margolin-world-design-ch8
+    source_file: 02-sources/2019-margolin-world-design-ch8/source.md
+    source_span: L7
+  supports:
+  - 04-knowledge/units/events/darbys-coke-smelting.md
+  - 04-knowledge/units/persons/abraham-darby.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_watt_steam_engine
+  statement_zh: 瓦特改良纽克曼蒸汽机，并与博尔顿合作推向市场。
+  statement_en: Watt improved the Newcomen steam engine and commercialized it with Boulton.
+  source:
+    doc_id: 2019-margolin-world-design-ch8
+    source_file: 02-sources/2019-margolin-world-design-ch8/source.md
+    source_span: L13
+  supports:
+  - 04-knowledge/units/works/watt-steam-engine.md
+  - 04-knowledge/units/persons/james-watt.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_stockton_darlington_1825
+  statement_zh: 1825年斯托克顿—达灵顿铁路成为世界第一条货运和客运铁路。
+  statement_en: The Stockton and Darlington Railway opened in 1825 as the world's first freight and passenger railway.
+  source:
+    doc_id: 2019-margolin-world-design-ch8
+    source_file: 02-sources/2019-margolin-world-design-ch8/source.md
+    source_span: L31
+  supports:
+  - 04-knowledge/units/events/stockton-and-darlington-railway-opens.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_rocket_1829
+  statement_zh: 1829年史蒂芬孙的火箭号以每小时36英里赢得利物浦—曼彻斯特铁路竞争。
+  statement_en: In 1829 Stephenson's Rocket won the Liverpool and Manchester Railway trials at 36 mph.
+  source:
+    doc_id: 2019-margolin-world-design-ch8
+    source_file: 02-sources/2019-margolin-world-design-ch8/source.md
+    source_span: L31
+  supports:
+  - 04-knowledge/units/works/rocket.md
+  - 04-knowledge/units/events/rocket-wins-the-rainhill-trials.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_cotton_gin_1793
+  statement_zh: 1793年惠特尼发明轧棉机，大幅提升棉花分离效率。
+  statement_en: In 1793 Eli Whitney invented the cotton gin, greatly increasing cotton processing efficiency.
+  source:
+    doc_id: 2019-margolin-world-design-ch8
+    source_file: 02-sources/2019-margolin-world-design-ch8/source.md
+    source_span: L616–L618
+  supports:
+  - 04-knowledge/units/works/cotton-gin.md
+  - 04-knowledge/units/events/invention-of-the-cotton-gin.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_clermont_1807
+  statement_zh: 1807年富尔顿的克莱蒙特号完成从纽约到奥尔巴尼的首次商业蒸汽航行。
+  statement_en: In 1807 Fulton's Clermont made its first commercial steam voyage from New York to Albany.
+  source:
+    doc_id: 2019-margolin-world-design-ch8
+    source_file: 02-sources/2019-margolin-world-design-ch8/source.md
+    source_span: L650
+  supports:
+  - 04-knowledge/units/works/clermont.md
+  - 04-knowledge/units/events/clermonts-first-voyage.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_us_patent_act_1790
+  statement_zh: 1790年美国颁布第一部专利法，保护发明者及其设计。
+  statement_en: The first U.S. Patent Act of 1790 protected inventors and their designs.
+  source:
+    doc_id: 2019-margolin-world-design-ch8
+    source_file: 02-sources/2019-margolin-world-design-ch8/source.md
+    source_span: L616
+  supports:
+  - 04-knowledge/units/events/first-u-s-patent-act.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_aztec_conquest_1521
+  statement_zh: 1519年科尔蒂斯抵达墨西哥，1521年特诺奇提特兰沦陷，阿兹特克被西班牙征服。
+  statement_en: Cortés reached Mexico in 1519; Tenochtitlan fell in 1521 and the Aztec Empire was conquered by Spain.
+  source:
+    doc_id: 2019-margolin-world-design-ch7
+    source_file: 02-sources/2019-margolin-world-design-ch7/source.md
+    source_span: L43
+  supports:
+  - 04-knowledge/units/events/spanish-conquest-of-the-aztec-empire.md
+  - 04-knowledge/units/persons/hernan-cortes.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_inca_conquest_1533
+  statement_zh: 1533年皮萨罗征服印加帝国。
+  statement_en: In 1533 Pizarro conquered the Inca Empire.
+  source:
+    doc_id: 2019-margolin-world-design-ch7
+    source_file: 02-sources/2019-margolin-world-design-ch7/source.md
+    source_span: L45
+  supports:
+  - 04-knowledge/units/events/spanish-conquest-of-the-inca-empire.md
+  - 04-knowledge/units/persons/francisco-pizarro.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_jamestown_1607
+  statement_zh: 1607年第一批英国殖民者抵达弗吉尼亚詹姆斯敦。
+  statement_en: In 1607 the first English colonists arrived at Jamestown, Virginia.
+  source:
+    doc_id: 2019-margolin-world-design-ch7
+    source_file: 02-sources/2019-margolin-world-design-ch7/source.md
+    source_span: L184
+  supports:
+  - 04-knowledge/units/events/english-colonists-arrive-at-jamestown.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_mexico_press_1539
+  statement_zh: 1538年克伦伯格成立墨西哥第一家印刷企业，1539年帕布洛抵墨并次年出版第一部书。
+  statement_en: Cromberger established New Spain's first printing enterprise in 1538; Pablos arrived in 1539 and published the first book the following year.
+  source:
+    doc_id: 2019-margolin-world-design-ch7
+    source_file: 02-sources/2019-margolin-world-design-ch7/source.md
+    source_span: L141
+  supports:
+  - 04-knowledge/units/events/first-printing-press-in-mexico.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_bay_psalm_1640
+  statement_zh: 1640年坎布里奇印刷厂出版北美殖民地第一本书《海湾圣诗》。
+  statement_en: In 1640 the Cambridge Press published the Bay Psalm Book, the first book printed in British North America.
+  source:
+    doc_id: 2019-margolin-world-design-ch7
+    source_file: 02-sources/2019-margolin-world-design-ch7/source.md
+    source_span: L214
+  supports:
+  - 04-knowledge/units/events/publication-of-the-bay-psalm-book.md
+  - 04-knowledge/units/publications/bay-psalm-book.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_declaration_1776
+  statement_zh: 1776年7月4日大陆会议通过《独立宣言》，由约翰·当列普印制。
+  statement_en: On 4 July 1776 the Continental Congress adopted the Declaration of Independence, printed by John Dunlap.
+  source:
+    doc_id: 2019-margolin-world-design-ch7
+    source_file: 02-sources/2019-margolin-world-design-ch7/source.md
+    source_span: L253, L329
+  supports:
+  - 04-knowledge/units/events/declaration-of-independence.md
+  - 04-knowledge/units/publications/declaration-of-independence-document.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_hangul_1446
+  statement_zh: 1446年世宗大王推广朝鲜语字母Hangul。
+  statement_en: In 1446 King Sejong promulgated Hangul, the Korean alphabet.
+  source:
+    doc_id: 2019-margolin-world-design-ch7
+    source_file: 02-sources/2019-margolin-world-design-ch7/source.md
+    source_span: L484
+  supports:
+  - 04-knowledge/units/events/promulgation-of-hangul.md
+  - 04-knowledge/units/terms/hangul.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_gutenberg_bible_1455
+  statement_zh: 1455年古腾堡/福斯特与舍弗在美因茨完成42行《圣经》印刷。
+  statement_en: In 1455 the 42-line Gutenberg Bible was completed in Mainz by Fust and Schöffer.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L184–L190
+  supports:
+  - 04-knowledge/units/works/gutenberg-42-line-bible.md
+  - 04-knowledge/units/events/gutenberg-prints-the-bible.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_luther_95_theses_1517
+  statement_zh: 1517年路德在维滕堡城堡教堂张贴《九十五条论纲》，印刷使其迅速传播。
+  statement_en: In 1517 Luther posted the Ninety-five Theses at the Castle Church in Wittenberg; printing spread them rapidly.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L206
+  supports:
+  - 04-knowledge/units/events/luther-posts-the-ninety-five-theses.md
+  - 04-knowledge/units/persons/martin-luther.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_constantinople_1453
+  statement_zh: 1453年奥斯曼军队攻占君士坦丁堡，拜占庭帝国灭亡。
+  statement_en: In 1453 Ottoman forces captured Constantinople, ending the Byzantine Empire.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L587
+  supports:
+  - 04-knowledge/units/events/ottoman-conquest-of-constantinople.md
+  - 04-knowledge/units/persons/mehmed-ii.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_columbus_1492
+  statement_zh: 1492年哥伦布在西班牙王室资助下抵达加勒比群岛。
+  statement_en: In 1492 Columbus reached the Caribbean islands with Spanish royal patronage.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L99
+  supports:
+  - 04-knowledge/units/events/columbus-reaches-the-caribbean.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_dutch_eic_1602
+  statement_zh: 1602年荷兰东印度公司成立，获亚洲贸易垄断权并发行股票。
+  statement_en: The Dutch East India Company was founded in 1602 with an Asian trade monopoly and issued shares.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L110
+  supports:
+  - 04-knowledge/units/events/dutch-east-india-company-founded.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_english_eic_1600
+  statement_zh: 1600年英国东印度公司成立，最初经营东亚、东南亚与印度贸易。
+  statement_en: The English East India Company was founded in 1600 to trade with East Asia, Southeast Asia, and India.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L148
+  supports:
+  - 04-knowledge/units/events/english-east-india-company-founded.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_louis_xiv_1661
+  statement_zh: 1661年路易十四开始亲政，科尔贝任财政部长推动法国工业体系。
+  statement_en: Louis XIV began his personal rule in 1661, with Colbert as finance minister building French industry.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L122
+  supports:
+  - 04-knowledge/units/events/louis-xiv-begins-his-reign.md
+  - 04-knowledge/units/persons/jean-baptiste-colbert.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_muteferrika_1729
+  statement_zh: 1729年穆特菲卡在伊斯坦布尔设立奥斯曼第一家伊斯兰印刷出版社。
+  statement_en: In 1729 Ibrahim Muteferrika established the first Islamic printing press in Istanbul.
+  source:
+    doc_id: 2019-margolin-world-design-ch6
+    source_file: 02-sources/2019-margolin-world-design-ch6/source.md
+    source_span: L659
+  supports:
+  - 04-knowledge/units/events/muteferrika-printing-press-established.md
+  - 04-knowledge/units/persons/ibrahim-muteferrika.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_qin_unification_221bce
+  statement_zh: 公元前221年秦始皇统一中国，建立秦朝。
+  statement_en: In 221 BCE Qin Shi Huang unified China and established the Qin dynasty.
+  source:
+    doc_id: 2019-margolin-world-design-ch5
+    source_file: 02-sources/2019-margolin-world-design-ch5/source.md
+    source_span: L19
+  supports:
+  - 04-knowledge/units/events/qin-shi-huang-unifies-china.md
+  - 04-knowledge/units/persons/qin-shi-huang.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_cai_lun_paper_105
+  statement_zh: 105年蔡伦改进造纸术，用天然纤维制浆抄纸。
+  statement_en: In 105 CE Cai Lun improved papermaking by pulping natural fibers into sheets.
+  source:
+    doc_id: 2019-margolin-world-design-ch5
+    source_file: 02-sources/2019-margolin-world-design-ch5/source.md
+    source_span: L71
+  supports:
+  - 04-knowledge/units/events/cai-lun-invents-paper.md
+  - 04-knowledge/units/procedures/papermaking.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_diamond_sutra_868
+  statement_zh: 868年唐朝刊印《金刚经》，为现存最早有明确纪年的雕版印刷书籍之一。
+  statement_en: The Diamond Sutra was printed in 868 during the Tang dynasty, among the earliest dated woodblock-printed books.
+  source:
+    doc_id: 2019-margolin-world-design-ch5
+    source_file: 02-sources/2019-margolin-world-design-ch5/source.md
+    source_span: L73
+  supports:
+  - 04-knowledge/units/events/publication-of-the-diamond-sutra.md
+  - 04-knowledge/units/publications/diamond-sutra.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_bi_sheng_movable_type_1045
+  statement_zh: 1045年左右毕昇发明胶泥活字印刷，早于古腾堡。
+  statement_en: Around 1045 Bi Sheng invented clay movable type, centuries before Gutenberg.
+  source:
+    doc_id: 2019-margolin-world-design-ch5
+    source_file: 02-sources/2019-margolin-world-design-ch5/source.md
+    source_span: L83–L85
+  supports:
+  - 04-knowledge/units/events/bi-sheng-invents-movable-type.md
+  - 04-knowledge/units/works/clay-movable-type.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_kairouan_mosque_670
+  statement_zh: 670年左右倭马亚王朝在凯鲁万建造大清真寺。
+  statement_en: The Great Mosque of Kairouan was built around 670 under the Umayyads.
+  source:
+    doc_id: 2019-margolin-world-design-ch5
+    source_file: 02-sources/2019-margolin-world-design-ch5/source.md
+    source_span: L163
+  supports:
+  - 04-knowledge/units/events/construction-of-the-great-mosque-of-kairouan.md
+  - 04-knowledge/units/buildings/great-mosque-of-kairouan.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_muslim_conquest_egypt_641
+  statement_zh: 641年穆斯林征服埃及，阿拉伯语逐渐取代希腊语/拉丁语。
+  statement_en: Muslim forces conquered Egypt in 641, and Arabic gradually replaced Greek and Latin.
+  source:
+    doc_id: 2019-margolin-world-design-ch5
+    source_file: 02-sources/2019-margolin-world-design-ch5/source.md
+    source_span: L159
+  supports:
+  - 04-knowledge/units/events/muslim-conquest-of-egypt.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_bantu_ironworks_1050
+  statement_zh: 班图人在公元500年引入铁器时代文化，约1050年在夸祖鲁-纳塔尔建立早期钢铁厂。
+  statement_en: Bantu peoples introduced Iron Age culture around 500 CE and established early ironworks in KwaZulu-Natal around 1050.
+  source:
+    doc_id: 2019-margolin-world-design-ch5
+    source_file: 02-sources/2019-margolin-world-design-ch5/source.md
+    source_span: L175
+  supports:
+  - 04-knowledge/units/events/bantu-ironworks.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_viking_raids
+  statement_zh: 维京人袭击欧洲沿海，其船队曾驶入君士坦丁堡。
+  statement_en: Vikings raided European coasts, and their fleet reached Constantinople.
+  source:
+    doc_id: 2019-margolin-world-design-ch4
+    source_file: 02-sources/2019-margolin-world-design-ch4/source.md
+    source_span: L15
+  supports:
+  - 04-knowledge/units/events/viking-raids-on-europe.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_modern_clock_paris
+  statement_zh: 巴黎完成了现代时钟制作，时钟与劳动商品化相关。
+  statement_en: A modern clock was completed in Paris, linking timekeeping to the commodification of labor.
+  source:
+    doc_id: 2019-margolin-world-design-ch4
+    source_file: 02-sources/2019-margolin-world-design-ch4/source.md
+    source_span: L21
+  supports:
+  - 04-knowledge/units/events/completion-of-the-modern-clock-in-paris.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_crusades
+  statement_zh: 十字军东征促进了欧洲与伊斯兰世界的技术与商品交流。
+  statement_en: The Crusades facilitated exchange of technology and goods between Europe and the Islamic world.
+  source:
+    doc_id: 2019-margolin-world-design-ch4
+    source_file: 02-sources/2019-margolin-world-design-ch4/source.md
+    source_span: L177
+  supports:
+  - 04-knowledge/units/events/the-crusades.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_eyeglasses_pisa
+  statement_zh: 13世纪眼镜在比萨普及，镜架被视为核心发明。
+  statement_en: Eyeglasses became common in Pisa in the thirteenth century, with the frame regarded as the core invention.
+  source:
+    doc_id: 2019-margolin-world-design-ch4
+    source_file: 02-sources/2019-margolin-world-design-ch4/source.md
+    source_span: L84
+  supports:
+  - 04-knowledge/units/events/eyeglasses-common-in-pisa.md
+  - 04-knowledge/units/works/eyeglasses.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_quran_revelation
+  statement_zh: 7世纪初穆罕默德昭示《古兰经》，阿拉伯语成为伊斯兰教官方语言。
+  statement_en: Muhammad revealed the Qur'an in the early seventh century, and Arabic became the official language of Islam.
+  source:
+    doc_id: 2019-margolin-world-design-ch4
+    source_file: 02-sources/2019-margolin-world-design-ch4/source.md
+    source_span: L137–L139
+  supports:
+  - 04-knowledge/units/events/revelation-of-the-quran.md
+  - 04-knowledge/units/publications/koran.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_banu_musa_book
+  statement_zh: 9世纪巴努·穆萨兄弟编著《精巧装置之书》。
+  statement_en: The Banu Musa brothers compiled the Book of Ingenious Devices in the ninth century.
+  source:
+    doc_id: 2019-margolin-world-design-ch4
+    source_file: 02-sources/2019-margolin-world-design-ch4/source.md
+    source_span: L179
+  supports:
+  - 04-knowledge/units/events/banu-musa-compile-the-book-of-ingenious-devices.md
+  - 04-knowledge/units/publications/book-of-ingenious-devices.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_al_jazari_book
+  statement_zh: 13世纪 al-Jazari 完成《精巧机械装置知识》，记录水钟与自动装置。
+  statement_en: In the thirteenth century al-Jazari completed the Book of Knowledge of Ingenious Mechanical Devices, documenting water clocks and automata.
+  source:
+    doc_id: 2019-margolin-world-design-ch4
+    source_file: 02-sources/2019-margolin-world-design-ch4/source.md
+    source_span: L195
+  supports:
+  - 04-knowledge/units/persons/al-jazari.md
+  - 04-knowledge/units/publications/book-of-knowledge-of-ingenious-mechanical-devices.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_fall_western_rome_476
+  statement_zh: 476年西罗马帝国陷落，古典时期结束。
+  statement_en: The Western Roman Empire fell in 476, marking the end of classical antiquity.
+  source:
+    doc_id: 2019-margolin-world-design-ch3
+    source_file: 02-sources/2019-margolin-world-design-ch3/source.md
+    source_span: L20
+  supports:
+  - 04-knowledge/units/events/fall-of-the-western-roman-empire.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_vesuvius_79
+  statement_zh: 79年维苏威火山爆发，掩埋庞贝与赫库兰尼姆。
+  statement_en: Mount Vesuvius erupted in 79 CE, burying Pompeii and Herculaneum.
+  source:
+    doc_id: 2019-margolin-world-design-ch3
+    source_file: 02-sources/2019-margolin-world-design-ch3/source.md
+    source_span: L100
+  supports:
+  - 04-knowledge/units/events/eruption-of-mount-vesuvius.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_constantinople_330
+  statement_zh: 330年君士坦丁大帝将拜占庭改名君士坦丁堡并定为都城。
+  statement_en: In 330 Constantine renamed Byzantium Constantinople and made it the imperial capital.
+  source:
+    doc_id: 2019-margolin-world-design-ch3
+    source_file: 02-sources/2019-margolin-world-design-ch3/source.md
+    source_span: L132
+  supports:
+  - 04-knowledge/units/events/foundation-and-renaming-of-constantinople.md
+  - 04-knowledge/units/persons/constantine.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_greek_alphabet_standard
+  statement_zh: 公元前8世纪左右希腊字母表标准化，并传入意大利。
+  statement_en: The Greek alphabet was standardized around the eighth century BCE and spread to Italy.
+  source:
+    doc_id: 2019-margolin-world-design-ch3
+    source_file: 02-sources/2019-margolin-world-design-ch3/source.md
+    source_span: L64
+  supports:
+  - 04-knowledge/units/events/standardization-of-the-greek-alphabet.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_roman_empire_117
+  statement_zh: 公元117年前后罗马帝国扩张至最大版图。
+  statement_en: The Roman Empire reached its greatest extent around 117 CE.
+  source:
+    doc_id: 2019-margolin-world-design-ch3
+    source_file: 02-sources/2019-margolin-world-design-ch3/source.md
+    source_span: L14
+  supports:
+  - 04-knowledge/units/events/roman-empire-at-its-greatest-extent.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_parthenon_447bce
+  statement_zh: 帕特农神庙建于公元前447—432年，是希腊古典建筑代表。
+  statement_en: The Parthenon was built 447–432 BCE as a landmark of Classical Greek architecture.
+  source:
+    doc_id: 2019-margolin-world-design-ch3
+    source_file: 02-sources/2019-margolin-world-design-ch3/source.md
+    source_span: L10–L38
+  supports:
+  - 04-knowledge/units/buildings/parthenon.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_sumerian_writing_before_3000bce
+  statement_zh: 苏美尔楔形文字可追溯至公元前3000年前，被认为是最早有记载的文字。
+  statement_en: Cuneiform in Sumer dates to before 3000 BCE and is considered the earliest recorded writing.
+  source:
+    doc_id: 2019-margolin-world-design-ch2
+    source_file: 02-sources/2019-margolin-world-design-ch2/source.md
+    source_span: L35
+  supports:
+  - 04-knowledge/units/events/emergence-of-writing-in-sumer.md
+  - 04-knowledge/units/terms/cuneiform.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_great_pyramid_khufu
+  statement_zh: 吉萨大金字塔为法老胡夫的陵墓，是埃及大型纪念性建筑的代表。
+  statement_en: The Great Pyramid of Giza is the tomb of Pharaoh Khufu and a landmark of Egyptian monumental architecture.
+  source:
+    doc_id: 2019-margolin-world-design-ch2
+    source_file: 02-sources/2019-margolin-world-design-ch2/source.md
+    source_span: L119
+  supports:
+  - 04-knowledge/units/buildings/great-pyramid-of-giza.md
+  - 04-knowledge/units/persons/cheops-khufu.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_battle_kadesh_1274bce
+  statement_zh: 公元前1274年赫梯与埃及在卡迭石交战，赫梯部署数千辆战车。
+  statement_en: At Kadesh in 1274 BCE the Hittites deployed thousands of chariots against Egypt.
+  source:
+    doc_id: 2019-margolin-world-design-ch2
+    source_file: 02-sources/2019-margolin-world-design-ch2/source.md
+    source_span: L70
+  supports:
+  - 04-knowledge/units/events/battle-of-kadesh.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_persian_conquest_babylon_539bce
+  statement_zh: 公元前539年居鲁士大帝率波斯人征服巴比伦。
+  statement_en: In 539 BCE Cyrus the Great led the Persians to conquer Babylon.
+  source:
+    doc_id: 2019-margolin-world-design-ch2
+    source_file: 02-sources/2019-margolin-world-design-ch2/source.md
+    source_span: L72
+  supports:
+  - 04-knowledge/units/events/persian-conquest-of-babylon.md
+  - 04-knowledge/units/persons/cyrus-the-great.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_qin_script_unification
+  statement_zh: 公元前2世纪秦始皇统一中国文字，推行小篆。
+  statement_en: In the second century BCE Qin Shi Huang unified Chinese script and promoted small seal script.
+  source:
+    doc_id: 2019-margolin-world-design-ch2
+    source_file: 02-sources/2019-margolin-world-design-ch2/source.md
+    source_span: L216
+  supports:
+  - 04-knowledge/units/events/qin-script-unification.md
+  - 04-knowledge/units/terms/small-seal-script.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_tutankhamun_tomb_1922
+  statement_zh: 1922年发现图坦卡蒙陵墓，出土大量家具与随葬品。
+  statement_en: Tutankhamun's tomb was discovered in 1922, yielding extensive furniture and funerary goods.
+  source:
+    doc_id: 2019-margolin-world-design-ch2
+    source_file: 02-sources/2019-margolin-world-design-ch2/source.md
+    source_span: L121
+  supports:
+  - 04-knowledge/units/events/discovery-of-tutankhamuns-tomb.md
+  - 04-knowledge/units/buildings/tomb-of-tutankhamun.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_egyptian_civilization_3100bce
+  statement_zh: 约公元前3100年埃及文明在尼罗河流域兴起，形成统一王朝。
+  statement_en: Egyptian civilization emerged in the Nile Valley around 3100 BCE with a unified dynasty.
+  source:
+    doc_id: 2019-margolin-world-design-ch2
+    source_file: 02-sources/2019-margolin-world-design-ch2/source.md
+    source_span: L101
+  supports:
+  - 04-knowledge/units/events/rise-of-egyptian-civilization.md
+  - 04-knowledge/units/civilizations/egyptian-civilization.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_out_of_africa_100k
+  statement_zh: 现代人类约10万年前起源于非洲，并在10万至5万年间迁出。
+  statement_en: Modern humans originated in Africa over 100,000 years ago and migrated out between 100,000 and 50,000 years ago.
+  source:
+    doc_id: 2019-margolin-world-design-ch1
+    source_file: 02-sources/2019-margolin-world-design-ch1/source.md
+    source_span: L29
+  supports:
+  - 04-knowledge/units/events/out-of-africa-migration.md
+  - 04-knowledge/units/persons/christopher-stringer.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_oldowan_discovery_1930s
+  statement_zh: 路易斯·利基在20世纪30年代于坦桑尼亚奥杜韦峡谷发现第一批奥杜韦工具。
+  statement_en: Louis Leakey discovered the first Oldowan tools at Olduvai Gorge in the 1930s.
+  source:
+    doc_id: 2019-margolin-world-design-ch1
+    source_file: 02-sources/2019-margolin-world-design-ch1/source.md
+    source_span: L37
+  supports:
+  - 04-knowledge/units/events/discovery-of-the-first-oldowan-tools.md
+  - 04-knowledge/units/persons/louis-leakey.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_acheulean_1_7mya
+  statement_zh: 阿舍利工具约170万年前开始传播到非洲、亚洲和欧洲大部分地区。
+  statement_en: Acheulean tools spread across Africa, Asia, and much of Europe from about 1.7 million years ago.
+  source:
+    doc_id: 2019-margolin-world-design-ch1
+    source_file: 02-sources/2019-margolin-world-design-ch1/source.md
+    source_span: L41
+  supports:
+  - 04-knowledge/units/cultures/acheulean.md
+  - 04-knowledge/units/works/acheulean-handaxe.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_aurignacian_mode4_47k
+  statement_zh: 奥瑞纳文化约在4.7万至4.1万年前出现于欧洲和西南亚，代表Mode 4工具。
+  statement_en: The Aurignacian culture appeared in Europe and southwestern Asia around 47,000–41,000 years ago, represented by Mode 4 tools.
+  source:
+    doc_id: 2019-margolin-world-design-ch1
+    source_file: 02-sources/2019-margolin-world-design-ch1/source.md
+    source_span: L61
+  supports:
+  - 04-knowledge/units/cultures/aurignacian.md
+  - 04-knowledge/units/works/aurignacian-mode-4-tool.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_jomon_pottery_12000bce
+  statement_zh: 日本绳文时代约公元前12000年至公元前300年，其陶器被认为是世界最古老陶器之一。
+  statement_en: The Japanese Jomon period ran from about 12,000 BCE to 300 BCE, and its pottery is among the world's oldest.
+  source:
+    doc_id: 2019-margolin-world-design-ch1
+    source_file: 02-sources/2019-margolin-world-design-ch1/source.md
+    source_span: L83
+  supports:
+  - 04-knowledge/units/cultures/jomon-culture.md
+  - 04-knowledge/units/works/jomon-pottery-cooking-vessel.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'
+- claim_id: claim_cave_art_40k_10k
+  statement_zh: 欧洲旧石器时代晚期洞穴壁画约在公元前40000年至公元前10000年，描绘动物与狩猎场景。
+  statement_en: Upper Paleolithic cave paintings in Europe date to about 40,000–10,000 BCE and depict animals and hunting scenes.
+  source:
+    doc_id: 2019-margolin-world-design-ch1
+    source_file: 02-sources/2019-margolin-world-design-ch1/source.md
+    source_span: L89–L91
+  supports:
+  - 04-knowledge/units/works/lascaux-cave-paintings.md
+  - 04-knowledge/units/works/altamira-cave-paintings.md
+  supported_by: []
+  confidence: medium
+  consensus: tentative
+  created: '2026-12-02'

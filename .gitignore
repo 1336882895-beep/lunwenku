@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Local secrets and settings
+.env
+.env.local
+.env.*.local
+.claude/settings.local.json
+.claude/settings.json
+**/settings.local.json
+
+# Temporary
+*.tmp
+*.temp
+*~
+.specstory/
+
+# Plain-text scratch/credential files (e.g. API key notes)
+*.txt
+**/*.txt

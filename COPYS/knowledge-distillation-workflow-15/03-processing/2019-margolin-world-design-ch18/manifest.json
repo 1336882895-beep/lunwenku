@@ -1,0 +1,44 @@
+{
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2019-margolin-world-design-ch18/source.md",
+      "sha256": "sha256:6023bc1893d8d0c144a361779441474f0223d520838c2e2f6e3eb1281aee4d44",
+      "role": "primary_text"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2019-margolin-world-design-ch18/source.md"
+    ]
+  },
+  "input_fingerprint": "sha256:24001992093f452985291979bcd3509902997750e8397563852c3a02768b6049",
+  "coverage": {
+    "source_blocks_total": 9,
+    "source_blocks_reviewed": 9,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 631,
+    "scope_lines_reviewed": 631
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code",
+    "reviewed_at": "2026-12-02T00:00:00Z",
+    "source_version": "sha256:24001992093f452985291979bcd3509902997750e8397563852c3a02768b6049",
+    "omission_count": 0,
+    "acceptance_boundary": "第18章正文 L1–L631，含标题、图注、OCR 报纸页与书目；书目按 apparatus 排除。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:ce6474c6f2c4fc9ba611b5d9ab211d2c89f2a94d8c1b461684656d7d2c682d95",
+    "semantic-units.jsonl": "sha256:a4538c01e46b8e748134c5fa955c880dd37be9de36c03cf3bebfb82d8ad83247",
+    "candidate-ledger.jsonl": "sha256:26f759b4603ed6a5a1c4b1927e4ab03bb576df5fdb7eae6a0e105f6718fc74c7",
+    "summary.md": "sha256:75c148e858c3e31e159adf8ac5fc60105abb5b5c358a7a371209da849d843879"
+  }
+}

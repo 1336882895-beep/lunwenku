@@ -1,0 +1,160 @@
+﻿类型,type,名称,英文名,子类,角色,准入,来源行,依据,备注
+人物,person,斐迪南大公,Archduke Franz Ferdinand,other,context,admit,L7,奥匈帝国王位继承人，在萨拉热窝被塞尔维亚民族主义者刺杀。,刺杀事件的端点人物。
+人物,person,埃里希·玛丽亚·雷马克,Erich Maria Remarque,other,context,admit,L11,德国作家，在小说《西线无战事》中回忆第一次世界大战的堑壕战经历。,
+人物,person,杰弗里·德·哈维兰,Geoffrey de Havilland,engineer,actor,admit,"L31, L39",英国飞机设计先驱；设计 BE2、DH4 等机型，战前即对飞机感兴趣。,
+人物,person,路易斯-夏尔乐·布雷盖,Louis-Charles Breguet,engineer,actor,admit,"L31, L41",法国飞机设计师；设计宝玑14，最早以硬铝和铝合金替代木材，战后创立航空运输公司。,
+人物,person,安东尼·福克,Anthony Fokker,engineer,actor,admit,"L39, L43, L49",荷兰人，在德国建立战斗机制造工厂；福克 E1 安装射击协调装置。,
+人物,person,雨果·容克斯,Hugo Junkers,engineer,actor,admit,"L39, L49",在德绍创立飞机制造厂，制造容克斯 J1 单翼机，机身采用硬铝。,
+人物,person,弗朗茨·施耐德,Franz Schneider,engineer,context,admit,L49,瑞士工程师，与索尼耶的早期专利是射击协调装置的基础。,
+人物,person,雷蒙德·索尼耶,Raymond Saulnier,engineer,context,admit,L49,法国飞机设计师，与施耐德的早期专利是射击协调装置的基础。,
+人物,person,斐迪南·冯·齐柏林,Count Ferdinand von Zeppelin,engineer,actor,admit,L53,飞艇开发者；在普法战争围攻巴黎期间观察热气球，获得飞艇设计思路。,
+人物,person,巴恩斯·沃利斯,Barnes Neville Wallis,engineer,actor,admit,L59,英国飞艇设计师；战争期间为维克斯公司生产三种飞艇，并与普拉特设计 R80。,
+人物,person,H.B.普拉特,H. B. Pratt,engineer,actor,admit,L59,沃利斯的设计搭档，共同设计 R80 飞艇。,
+人物,person,查尔斯 F.G. 马斯特曼,Charles F. G. Masterman,other,actor,admit,L67,英国新闻记者、自由政治家；指导建立战时宣传部。,
+人物,person,赫伯特·乔治·威尔斯,H. G. Wells,other,actor,admit,L67,作家，在英国战时宣传部中发挥重要作用。,
+人物,person,阿瑟·柯南道尔,Arthur Conan Doyle,other,actor,admit,L67,小说家，在英国战时宣传部中发挥重要作用。,
+人物,person,路易斯·雷马克斯,Louis Raemakers,artist,actor,admit,L67,荷兰画家、漫画家；为战时宣传部第一本小册子绘制贬义漫画。,
+人物,person,比弗布鲁克勋爵,Lord Beaverbrook,other,actor,admit,L67,加拿大报业大亨；负责英国政府信息部，专事对敌国宣传。,
+人物,person,洛德·诺斯克利夫,Lord Northcliffe,other,actor,admit,L67,英国报纸大亨，拥有《伦敦时报》等报纸；信息部领导人之一。,
+人物,person,艾尔弗雷德·利特,Alfred Leete,artist,actor,admit,L69,1916 年征兵海报作者，描绘基奇纳勋爵手指指向新兵。,
+人物,person,基奇纳勋爵,Lord Kitchener,other,subject,admit,L69,英国战争部长；其形象成为“你的国家需要你”海报的核心。,
+人物,person,E.V.凯利,E. V. Kealy,artist,actor,admit,L69,设计“英国女性的呼吁——向前进！”海报。,
+人物,person,萨维尔·卢姆利,Savile Lumley,artist,actor,admit,L69,设计“爸爸，你在战争中做了什么？”海报。,
+人物,person,弗兰克·布兰格温,Frank Brangwyn,artist,actor,admit,L69,绘图员；绘制严酷战争暴行图纸，推动战争债券与烟草募捐。,
+人物,person,乔治·克瑞尔,George Creel,other,actor,admit,L71,记者，率领美国公共信息委员会，创建绘画宣传部。,
+人物,person,查尔斯·丹吉布森,Charles Dana Gibson,artist,actor,admit,L71,著名艺术家，领导绘画宣传部；时任插画家协会主席，招募战时海报艺术家。,
+人物,person,霍华德·钱德勒·克里斯蒂,Howard Chandler Christy,artist,actor,admit,"L71, L73",以“克里斯蒂女孩”形象绘制海军招募海报。,
+人物,person,詹姆斯·蒙哥马利·弗拉格,James Montgomery Flagg,artist,actor,admit,"L71, L73",恢复山姆大叔形象，绘制“我需要你加入美军”海报。,
+人物,person,亨利·罗利,Henry Raleigh,artist,actor,admit,L73,绘制“野人或家庭”海报，描绘德国士兵攻击怀抱婴儿的妇女。,
+人物,person,约翰·沃伦·诺顿,John Warren Norton,artist,actor,admit,L73,设计“远离美国”海报，以血湿的德国靴子表现德国劫掠欲望。,
+人物,person,哈利·R.霍普斯,H. R. Hopps,artist,actor,admit,L73,绘制“毁灭这只怪兽”海报，以戴德军头盔的猿猴形象表现敌人。,
+人物,person,卢西恩·伯恩哈德,Lucian Bernhard,artist,actor,admit,"L79, L81",德国海报主要设计师；绘制护甲拳头砸向黑色字母的战争贷款海报。,
+人物,person,汉斯·鲁迪·尔特,Hans Rudi Erdt,artist,actor,admit,"L79, L81",德国海报主要设计师；绘制 U 型潜艇船长透过潜望镜凝视的海报。,
+人物,person,路德维希·霍尔维恩,Ludwig Hohlwein,artist,actor,admit,"L79, L83",德国海报主要设计师；绘制鲁登道夫残疾人基金海报，以伤残士兵与工具为形象。,
+人物,person,朱尔斯·让·路易·福兰,Jules Jean-Louis Forain,artist,actor,admit,L85,法国艺术家，参与本国海报宣传。,
+人物,person,亚伯·费夫雷,Abel Faivre,artist,actor,admit,L85,法国艺术家，参与本国海报宣传。,
+机构,institution,维克斯父子公司,"Vickers, Sons & Company",firm,actor,admit,"L15, L59",1896 年收购生产马克沁机枪的公司；改进并生产维氏枪，也为英国飞艇提供制造能力。,
+机构,institution,克虏伯,Krupp,firm,actor,admit,L17,德国军工企业；工程师设计大炮，使德国成为全球最大军备供应国。,
+机构,institution,施耐德公司,Schneider et Cie,firm,actor,admit,L21,法国军火制造商，生产焦施耐德型坦克。,
+机构,institution,英国军队,British Army,other,actor,admit,"L15, L19",1912 年采用维氏枪为标准机枪；1916 年首次将坦克投入行动。,军事组织，不行使独立公共权力，归 institution 而非 political_entity。
+机构,institution,英国陆军航空队,Royal Flying Corps,other,context,admit,L39,以 BE2 型飞机为标准军用飞机。,
+机构,institution,德国最高指挥部,German High Command,other,actor,admit,L53,成功将飞艇作为轰炸机使用。,
+机构,institution,法国军队,French Army,other,actor,admit,L21,放弃焦施耐德型坦克，改选英国马克V型坦克。,
+机构,institution,福克公司,Fokker,firm,actor,admit,"L41, L49",在德国建立战斗机工厂；工程团队设计机枪与螺旋桨同步装置，生产 E 系列飞机。,
+机构,institution,容克斯飞机制造厂,Junkers,firm,actor,admit,L49,容克斯在德绍创立，生产采用硬铝机身的飞机。,
+机构,institution,宣传圣会,Congregation for the Propagation of the Faith,religious-order,context,admit,L63,1622 年成立的天主教会办事处，旨在寻求新信徒；“宣传”一词由此而来。,
+机构,institution,德国战时新闻办公室,German wartime press office,government-agency,actor,admit,L67,战争开始后发出宣传攻势，以保持前线和后方士气。,
+机构,institution,英国战时宣传部,British War Propaganda Bureau,government-agency,actor,admit,L67,在马斯特曼指导下建立，寻求国内外对战争的支持。,
+机构,institution,英国信息科,Department of Information,government-agency,actor,admit,L67,1917 年初成立，全面负责小册子、报纸照片、战争画和电影等宣传材料。,
+机构,institution,英国政府信息部,Ministry of Information,government-agency,actor,admit,L67,信息科在一年内升级为国家级的政府信息部，由比弗布鲁克勋爵负责。,
+机构,institution,招募委员会,Parliamentary Recruiting Committee,government-agency,actor,admit,L69,通过征兵海报开展志愿者招募宣传。,
+机构,institution,美国公共信息委员会,Committee on Public Information,government-agency,actor,admit,L71,1917 年美国宣战后立即成立，由约 20 个部门组成，覆盖报纸、杂志、广告、演讲、漫画和电影。,
+机构,institution,绘画宣传部,Division of Pictorial Publicity,government-agency,actor,admit,L71,克瑞尔创建，由查尔斯·丹吉布森领导，招募艺术家设计战时海报。,
+机构,institution,插画家协会,Society of Illustrators,society,context,admit,L71,1901 年成立；吉布森时任主席，从中招募海报艺术家。,
+机构,institution,海报之友协会,Verein der Plakatfreunde (Poster Friends Association),society,actor,admit,L79,战前推广“适当的海报派”运动，战时委托多幅德国海报。,
+机构,institution,鲁登道夫残疾人基金,Ludendorff Fund,foundation,context,admit,L83,以霍尔维恩海报宣传，为战争伤残人士募款。,
+政治主体,political_entity,奥匈帝国,Austria-Hungary,empire,actor,admit,L7,王位继承人斐迪南大公被刺后，与德国等组成同盟国参战。,
+政治主体,political_entity,德意志帝国,German Empire,empire,actor,admit,"L7, L17",同盟国主要成员；克虏伯大炮帮助德国在远距离进攻中占据优势。,
+政治主体,political_entity,奥斯曼帝国,Ottoman Empire,empire,actor,admit,L7,与德国、奥匈帝国结盟参战。,
+政治主体,political_entity,俄罗斯帝国,Russian Empire,empire,actor,admit,L7,协约国成员；战争导致帝国崩溃。,
+政治主体,political_entity,法兰西第三共和国,French Third Republic,republic,actor,admit,L7,协约国成员；法国军队与军火制造商参与战争。,
+政治主体,political_entity,意大利王国,Kingdom of Italy,kingdom,actor,admit,L7,协约国成员。,
+政治主体,political_entity,日本帝国,Empire of Japan,empire,actor,admit,L7,协约国成员。,
+政治主体,political_entity,美国,United States,republic,actor,admit,"L7, L71",1917 年结束三年中立加入协约国；成立公共信息委员会开展宣传。,
+政治主体,political_entity,英国,United Kingdom,kingdom,actor,admit,"L25, L67",海军强国；建立战时宣传部与信息部，主导对内外宣传。,
+政治主体,political_entity,比利时,Belgium,kingdom,context,admit,"L17, L21",德国军队途经比利时向法国前进；比利时关键堡垒被贝尔莎大炮摧毁。,本章多作地理通道使用，若按领土角色也可归 place；此处保留国家身份。
+文化,culture,“适当的海报派”运动,Sachplakat movement,movement,context,admit,L79,战前由海报之友协会推广的德国海报运动，强调强烈的图像特征与典型印刷字体。,
+文化,culture,立体主义,Cubism,movement,context,admit,L85,当时的先锋运动之一；本章指出海报设计仍脱离立体主义等先锋运动。,
+文化,culture,未来主义,Futurism,movement,context,admit,L85,当时的先锋运动之一；本章指出海报设计仍脱离未来主义等先锋运动。,
+文化,culture,先锋运动,Avant-garde movements,movement,context,admit,L85,立体主义、未来主义等运动的集合称谓；本章强调其与战时海报的分离。,
+文化,culture,美国海报风格,American poster style,style,context,admit,L73,简单易懂、带爱国图标或怪诞敌人形象的美国战时海报风格。,
+地点,place,萨拉热窝,Sarajevo,city,context,admit,L7,1914 年斐迪南大公在此被刺杀，成为战争导火索。,
+地点,place,巴黎,Paris,city,context,admit,L17,“长马克斯”从 75 英里外多次炮击巴黎。,
+地点,place,英吉利海峡,English Channel,geographical_region,context,admit,L25,德国潜艇需绕行以到达大西洋，协约国在此部署反潜巡逻。,
+地点,place,大西洋,Atlantic Ocean,geographical_region,context,admit,L25,德国潜艇绕过英吉利海峡后进入的作战海域。,
+地点,place,德绍,Dessau,city,context,admit,L49,容克斯在此创立飞机制造厂。,
+地点,place,索姆河,Somme,geographical_region,context,admit,L31,索姆河战役发生地；马克I型坦克于 1916 年 9 月在此投入。,
+地点,place,欧洲,Europe,geographical_region,context,admit,L7,战争爆发时充满政治和经济竞争的主要大陆。,
+作品,work,马克沁机枪,Maxim gun,,subject,admit,L15,19 世纪广泛使用的机枪，维克斯父子公司收购其生产公司。,
+作品,work,维氏枪,Vickers gun,,subject,admit,L15,维克斯公司在马克沁机枪基础上改进，1912 年成为英军标准机枪，并用于飞机、坦克和高射炮。,
+作品,work,机枪08,Maschinengewehr 08,,subject,admit,L15,德国生产的马克沁机枪型号，几乎是对之前武器的直接复制。,
+作品,work,贝尔莎大炮,Big Bertha,,subject,admit,L17,克虏伯工程师设计的可移动榴弹炮，可发射一吨重、超过 9 英里的炮弹。,
+作品,work,长马克斯,Long Max,,subject,admit,L17,克虏伯生产的大炮，炮管长 112 英尺、重 180 吨，需 60 人装载发射。,
+作品,work,小威利,Little Willie,,subject,admit,L19,第一个实验坦克。,
+作品,work,马克I型坦克,Mark I tank,,subject,admit,L19,英国军队采用的第二种版本坦克，1916 年末首次行动。,
+作品,work,马克A型坦克,Mark A tank,,subject,admit,L19,战争后期部署的更快更轻的坦克型号之一。,原文与惠比特型并列；两者可能指同一车型的不同称谓，待核。
+作品,work,惠比特型坦克,Whippet tank,,subject,admit,L19,战争后期部署的更快更轻的坦克型号之一。,原文与马克A型并列；两者可能指同一车型的不同称谓，待核。
+作品,work,马克V型坦克,Mark V tank,,subject,admit,L21,1918 年中期以圆形支撑框架解决软泥浆中停车问题。,
+作品,work,焦施耐德型坦克,Char Schneider,,subject,admit,L21,法国施耐德公司生产，1917 年引进时表现不佳，被法国军队放弃。,
+作品,work,卢西塔尼亚号,Lusitania,,subject,admit,L25,"1915 年被德国军队击沉的英国游轮，船上近 2,000 名乘客和工作人员。",
+作品,work,UA潜艇,UA submarine,,subject,admit,L25,1916 年德国设计师生产的更大、航程更远的潜艇，可装载 19 枚鱼雷。,
+作品,work,莱特兄弟双翼飞机,Wright brothers' biplane,,subject,admit,L29,早期军用飞机的结构原型：木质框架上覆盖帆布。,
+作品,work,BE2型飞机,BE2,,subject,admit,L39,德·哈维兰设计的第三架飞机，战争开始时成为英国陆军航空队标准军用飞机。,
+作品,work,DH4双翼飞机,DH4,,subject,admit,L39,"德·哈维兰设计的双座轰炸机，美国生产近 5,000 台并于 1917 年投入战争。",
+作品,work,索普维斯骆驼,Sopwith Camel,,subject,admit,L39,英国飞机，比其他协约国飞机摧毁更多敌机。,
+作品,work,宝玑14,Breguet 14,,subject,admit,L41,布雷盖设计，几乎完全由硬铝和铝合金制成，集侦察、轰炸、空中救护于一体。,
+作品,work,纽波特11,Nieuport 11,,subject,admit,L41,法国军用飞机，因体积小巧被称为“宝宝”或“婴儿”。,
+作品,work,纽波特17,Nieuport 17,,subject,admit,L41,接替纽波特11，体积略大，超过福克公司飞机，德国最高指挥部复制其设计。,
+作品,work,福克E1,Fokker E1,,subject,admit,L49,首次安装射击协调装置的单翼机，之后 E 系列也安装该装置。,
+作品,work,容克斯J1,Junkers J1,,subject,admit,L49,1916 年底完成的第一架容克斯单翼机，机身采用硬铝，装甲可抵御地面火力。,
+作品,work,齐柏林飞艇,Zeppelin airship,,subject,admit,L53,以开发者齐柏林命名的飞艇，1900 年首次试飞；德国最高指挥部将其作为轰炸机使用。,
+作品,work,R80飞艇,R80 airship,,subject,admit,L59,沃利斯与普拉特在现有飞艇基础上设计的流线型飞艇，具备子弹头和超薄气动形式。,
+作品,work,“你的国家需要你”海报,"""Your Country Needs You"" poster",,subject,admit,L69,艾尔弗雷德·利特 1916 年海报，描绘基奇纳勋爵手指指向新兵。,
+作品,work,“英国女性的呼吁——向前进！”海报,"""Women of Britain Say 'Go!'"" poster",,subject,admit,L69,E.V.凯利设计的征兵海报。,
+作品,work,“爸爸，你在战争中做了什么？”海报,"""Daddy, What Did You Do in the War?"" poster",,subject,admit,L69,萨维尔·卢姆利最知名的海报，描绘父亲、女儿与玩玩具士兵的儿子。,
+作品,work,“我需要你加入美军”海报,"""I Want You for U.S. Army"" poster",,subject,admit,L73,弗拉格恢复山姆大叔形象的海报，手指指向观者。,
+作品,work,“野人或家庭”海报,"""Hun or Home"" poster",,subject,admit,L73,亨利·罗利绘制，描绘德国士兵攻击怀抱婴儿的年轻妇女。,
+作品,work,“远离美国”海报,"""Keep These Off the USA"" poster",,subject,admit,L73,约翰·沃伦·诺顿设计，以血湿的德国靴子表现德国劫掠欲望。,
+作品,work,“毁灭这只怪兽”海报,"""Destroy This Mad Brute"" poster",,subject,admit,L73,哈利·R.霍普斯绘制，描绘戴德军头盔的猿猴怀抱晕倒女人。,
+作品,work,埃尔特U型潜艇海报,Hans Rudi Erdt U-boat poster,,subject,admit,L81,描绘 U 型潜艇船长透过潜望镜凝视、击沉敌船的海报。,
+作品,work,伯恩哈德战争贷款海报,Lucian Bernhard war loan poster,,subject,admit,L81,护甲拳头砸在德国黑色字母文本上的海报，标语为“这就是通往和平的道路”。,
+作品,work,霍尔维恩残疾军人基金海报,Ludwig Hohlwein Ludendorff Fund poster,,subject,admit,L83,描绘受伤士兵一手拄拐、一手拿工具，背景留白，下方为哥特字母。,
+出版物,publication,《西线无战事》,All Quiet on the Western Front,monograph,context,admit,L11,雷马克的小说，回忆第一次世界大战中的堑壕战经历。,
+出版物,publication,《伦敦时报》,The Times,newspaper,context,admit,L67,诺斯克利夫拥有的报纸之一，属于信息部宣传体系。,
+术语,term,宣传,Propaganda,,context,admit,L63,源自拉丁语，参考 1622 年宣传圣会；一战期间协约国与同盟国均大规模使用。,
+术语,term,公共信息,Public Information,,context,admit,L63,一战期间宣传在国内的称呼；各国传播“公共信息”以获取战争支持、恐吓敌人。,
+术语,term,机械化战争,Mechanized warfare,,context,admit,L9,汽车和飞机发明后的第一次机械化战争；机枪、坦克、潜艇、飞机和飞艇改变战争规则。,
+术语,term,德国黑字母,German blackletter,,context,admit,L79,德国战时海报频繁采用的传统字体；被宣称比罗马字母更具民族认同感。,
+术语,term,罗马字母,Roman letters,,context,admit,L79,与德国黑字母对比的早期世界性字体。,
+术语,term,战争债券,War bonds,,context,admit,"L69, L81",战时宣传的重要募资工具；布兰格温、伯恩哈德等均为之绘制海报。,
+术语,term,图片宣传,Pictorial propaganda,,context,admit,L85,本章讨论的战时图像宣传；需求强大，但海报设计仍脱离先锋运动。,
+术语,term,山姆大叔,Uncle Sam,,context,admit,L73,弗拉格海报恢复的美国国家人格化形象。,
+术语,term,克里斯蒂女孩,Christy Girl,,context,admit,"L71, L73",克里斯蒂反复描绘的女性形象，用于海军招募海报。,
+术语,term,U型潜水艇,U-boat,,context,admit,L25,德国挑战英国海军的主力潜艇；发射水下鱼雷攻击商船。,
+术语,term,飞艇,Airship,,context,admit,L53,有顶的巨大桁架，由内燃机提供动力；德国将其作为轰炸机使用。,
+术语,term,机枪,Machine gun,,context,admit,L9,一战新式武器；有效帮助英国征服非洲土著部落，并改变战场策略。,
+术语,term,坦克,Tank,,context,admit,L19,机动装甲车辆，在轨道或踏板上运行，带旋转炮塔和顶部机枪。,
+术语,term,飞机,Airplane,,context,admit,L29,一战期间取得质的飞越；从观察工具发展为高度发达的攻击工具。,
+观念,idea,公共信息作为心理战术,Public information as psychological warfare,theory,context,admit,L65,本章提出：一战是第一次将“公共信息”作为战时后方心理战术用于对付敌人的军事冲突。,由宣传、公共信息、敌我士气等术语构成。
+观念,idea,黑字母的民族认同论,Blackletter as national identity,ideology,context,admit,L79,德国宣传者宣称黑字母比罗马字母更适合战时使用，具有强烈的民族认同感。,字体选择被赋予民族认同主张。
+观念,idea,吉布森的形象化海报原则,Gibson's pictorial poster principle,theory,context,admit,L71,吉布森批评文字化海报，主张形象化海报能生动描绘国家需求，应随处可见。,一条关于海报设计方法的主张。
+事件,event,第一次世界大战,World War I,historical_occurrence,context,admit,L7–L11,"1914 年 8 月爆发，1918 年底协约国击败同盟国；800 多万士兵与约 1,300 万平民丧生，四大帝国崩溃。",
+事件,event,萨拉热窝刺杀,Assassination of Archduke Franz Ferdinand,historical_occurrence,context,admit,L7,塞尔维亚民族主义者在萨拉热窝刺杀奥匈帝国王位继承人斐迪南大公，成为战争导火索。,
+事件,event,普法战争,Franco-Prussian War,historical_occurrence,context,admit,L9,1870—1871 年；重型火炮大大改善了这种冲突，齐柏林在此期间观察热气球。,
+事件,event,索姆河战役,Battle of the Somme,historical_occurrence,context,admit,L31,1916 年 9 月，马克I型坦克在此投入。,
+事件,event,卢西塔尼亚号击沉,Sinking of the Lusitania,historical_occurrence,context,admit,L25,"1915 年德国军队击沉英国游轮卢西塔尼亚号，船上近 2,000 人。",
+事件,event,齐柏林飞艇首次试飞,First Zeppelin flight,historical_occurrence,context,admit,L53,飞艇在 1900 年首次试飞。,
+事件,event,美国参战,American entry into World War I,historical_occurrence,context,admit,"L7, L71",1917 年美国经过三年中立加入协约国，随即成立公共信息委员会。,
+工序,procedure,堑壕战,Trench warfare,process,context,admit,L11,双方蹲在被铁丝网包围的战壕中，向敌人发射子弹和炮弹；雷马克在小说中回忆这种经历。,与 term 的边界：本章描述的是作战方式与条件，故归 procedure；若只作定义可归 term。
+工序,procedure,空中散发宣传品,Aerial leaflet distribution,process,context,admit,L63,双方采用的新宣传形式：把有图或纯文字的小册子从飞机上散落到敌人领土上空。,
+工序,procedure,高速印刷,High-speed printing,manufacturing,context,admit,L63,宣传者用于生产海报、报纸、杂志、明信片、邮票和信件的新技术。,与 term 的边界：本章强调其作为生产技术，故归 procedure。
+人物,person,约瑟夫·里因德克,Joseph C. Leyendecker,,,pending/mention_only,L71,仅列名，未单独陈述。,未建卡
+人物,person,路易·费彻,Louis Fancher,,,pending/mention_only,L71,仅列名，未单独陈述。,未建卡
+人物,person,罗伯特·怀尔德克,Robert Wildhack,,,pending/mention_only,L71,仅列名，未单独陈述。,未建卡
+人物,person,弗雷德·库珀,Fred Cooper,,,pending/mention_only,L71,仅列名，未单独陈述。,未建卡
+人物,person,朱利叶斯·给普开斯,Julius Gipkens,,,pending/mention_only,L79,仅列为德国主要设计师，未单独陈述作品。,未建卡
+人物,person,路易斯·奥本海姆,Louis Oppenheim,,,pending/mention_only,L79,仅列为德国主要设计师，未单独陈述作品。,未建卡
+人物,person,马尔切洛·达多维奇,Marcello Dudovich,,,pending/mention_only,L85,仅列名，未单独陈述。,未建卡
+人物,person,阿希尔·莫萨恩,Achille Mauzan,,,pending/mention_only,L85,仅列名，未单独陈述。,未建卡
+人物,person,米哈利·比罗,Mihaly Biró,,,pending/mention_only,L85,仅列名，未单独陈述。,未建卡
+人物,person,约瑟夫·彭内尔,Joseph Pennell,,,pending/mention_only,L73,原文在该处截断，未形成可判读陈述；待补原文。,未建卡
+政治主体,political_entity,塞尔维亚,Serbia,,,pending/mention_only,L7,仅出现“塞尔维亚民族主义者”，未对国家作实质陈述。,未建卡
+政治主体,political_entity,加拿大,Canada,,,pending/mention_only,L7,仅列为协约国成员。,未建卡
+政治主体,political_entity,澳大利亚,Australia,,,pending/mention_only,L7,仅列为协约国成员。,未建卡
+政治主体,political_entity,罗马尼亚,Romania,,,pending/mention_only,L7,仅列为协约国成员。,未建卡
+政治主体,political_entity,希腊,Greece,,,pending/mention_only,L7,仅列为协约国成员。,未建卡
+建筑,building,比利时关键堡垒,Belgian fort (unnamed),,,pending/mention_only,L17,被贝尔莎大炮摧毁，但原文未给出名称与身份；待决。,未建卡
+机构,institution,法国航空公司,Air France,,,pending/mention_only,L41,布雷盖战后创立的航空运输公司的最终形态，仅一句带过；待决。,未建卡
+观念,idea,民族主义,Nationalism,,,pending/mention_only,L7,仅出现“塞尔维亚民族主义者”，未展开主张；待决。,未建卡
+观念,idea,总体战,Total war,,,pending/mention_only,L7,本章描述总体战特征，但未使用该术语；待核。,未建卡
+档案,archive,胡佛档案馆宣传海报,Hoover Institution Archives propaganda posters,,,pending/mention_only,L98,属参考文献/学术装置，不是本章正文研究对象。,未建卡

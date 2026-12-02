@@ -1,0 +1,14 @@
+{"semantic_unit_id": "su001", "summary": "导论：电力/内燃机、1900—1917年设计、制造联盟与科学管理。", "source_block_refs": ["b002"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su002", "summary": "欧洲汽车起源：戴姆勒、本茨、标致、De Dion、米其林、菲亚特等。", "source_block_refs": ["b003"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su003", "summary": "美国汽车与福特大规模生产：奥茨、杜里埃、T型车、高地公园流水线。", "source_block_refs": ["b004"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su004", "summary": "汽车设计改进与飞机发明：凯特林、莱特兄弟、布莱里奥、容克斯。", "source_block_refs": ["b005"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su005", "summary": "德意志制造联盟：穆特修斯、标准化辩论、贝伦斯/AEG、格罗皮乌斯。", "source_block_refs": ["b006"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su006", "summary": "德国商业艺术：sachplakat、伯恩哈德、尔特、霍尔维恩、字体与私人出版社。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su007", "summary": "德国海报与字体：海报之友协会、柏林/慕尼黑商业艺术。", "source_block_refs": ["b007"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su008", "summary": "法国装饰艺术：波烈、马丁工作室、立体派宅院、勒·柯布西耶。", "source_block_refs": ["b008"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su009", "summary": "英国：DIA、欧米茄工坊、伦敦地铁、约翰斯顿铁路体。", "source_block_refs": ["b009"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su010", "summary": "意大利：菲亚特、奥利维蒂、蒙台梭利、海报与字体。", "source_block_refs": ["b010"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su011", "summary": "斯堪的纳维亚、荷兰与俄国：詹森、飞利浦、普梯洛夫。", "source_block_refs": ["b011"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su012", "summary": "美国科学管理：泰勒、吉尔布雷斯、时间记录、家政工程、自助零售。", "source_block_refs": ["b012"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su013", "summary": "美国广告、商业艺术与印刷：斯科特、商标、插图、ATF、AIGA。", "source_block_refs": ["b013"], "loss_note": "无", "uncertainty": "低"}
+{"semantic_unit_id": "su014", "summary": "参考文献与书目：apparatus，不进入 KU。", "source_block_refs": ["b014"], "loss_note": "无", "uncertainty": "低"}
